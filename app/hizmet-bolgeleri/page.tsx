@@ -16,7 +16,7 @@ const playfair = Playfair_Display({
 export const metadata = constructMetadata({
   title: 'Hizmet Bölgeleri | İstanbul Çekici & Oto Kurtarma | NEON',
   description:
-    'NEON Oto Kurtarma hizmet bölgeleri: Bakırköy, Ataköy, Florya, Zeytinburnu, Bahçelievler, Fatih, Küçükçekmece ve çevresi. 7/24 oto çekici ve yol yardım.',
+    'NEON Oto Kurtarma hizmet bölgeleri: Bakırköy, Ataköy, Florya, Zeytinburnu, Bahçelievler, Fatih, Küçükçekmece, Başakşehir ve çevresi. 7/24 oto çekici ve yol yardım.',
   path: '/hizmet-bolgeleri',
 });
 
