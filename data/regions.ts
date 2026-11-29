@@ -34,7 +34,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "NEON Oto Kurtarma'nın merkezi Bakırköy'de, Zuhuratbaba'da bulunuyor. Bakırköy'de çekici, oto kurtarıcı ya da acil yol yardım arıyorsanız ekibi doğrudan merkezimizden yönlendiriyoruz. Telefonla arayabilir ya da WhatsApp'tan konumunuzu gönderebilirsiniz.",
+      "NEON Oto Kurtarma'nın merkezi Bakırköy'de, Zuhuratbaba'da bulunuyor. Bakırköy'de çekici, oto kurtarıcı ya da acil yol yardım arıyorsanız 7/24 ekibi doğrudan merkezimizden yönlendiriyoruz. Telefonla arayabilir ya da WhatsApp'tan konumunuzu gönderebilirsiniz.",
     areas: ["Zuhuratbaba", "Cevizlik", "Kartaltepe", "İncirli", "Yeşilköy", "Yeşilyurt", "Florya", "Ataköy"],
     roads: ['E-5 (D100) Bakırköy hattı', 'Sahil Yolu', 'Bakırköy merkez ana caddeleri'],
     situations: [
@@ -87,7 +87,7 @@ export const REGIONS: RegionItem[] = [
     updatedAt: '2026-11-30',
     side: 'avrupa',
     intro:
-      "Ataköy, Bakırköy'ün sahil kesiminde yer alıyor ve merkezimize yakın. Ataköy'de oto çekici, akü takviye ya da lastik değişimi gerektiğinde konumunuzu gönderin, ekibimiz yönlendirilsin.",
+      "Ataköy, Bakırköy'ün sahil kesiminde yer alıyor. Ataköy'de oto çekici, akü takviye ya da lastik değişimi gerektiğinde 7/24 arayabilir ya da konumunuzu gönderebilirsiniz.",
     areas: ['Ataköy 1. Kısım', 'Ataköy 2-5-6. Kısım', 'Ataköy 7-8-9-10. Kısım', 'Ataköy 3-4-11. Kısım', 'Ataköy Marina çevresi'],
     roads: ['E-5 (D100)', 'Ataköy sahil yolu', 'Ataköy iç caddeleri'],
     situations: [
@@ -105,7 +105,7 @@ export const REGIONS: RegionItem[] = [
     updatedAt: '2026-11-30',
     side: 'avrupa',
     intro:
-      "Florya, Bakırköy'ün batı ucunda, Küçükçekmece sınırına yakın. Florya'da yolda kaldığınızda merkezimizden ekip yönlendiriyor; çekici, akü takviye ve lastik değişimi gibi yol yardım hizmetleri veriyoruz.",
+      "Florya, Bakırköy'ün batı ucunda, Küçükçekmece sınırına yakın. Florya'da yolda kaldığınızda 7/24 ekip yönlendiriyor; çekici, akü takviye ve lastik değişimi gibi yol yardım hizmetleri veriyoruz.",
     areas: ['Florya sahil çevresi', 'Florya Atatürk Ormanı çevresi', 'Florya iç mahalleleri'],
     roads: ['E-5 (D100)', 'Florya sahil yolu', 'Yeşilköy–Florya hattı'],
     situations: [
@@ -123,7 +123,7 @@ export const REGIONS: RegionItem[] = [
     updatedAt: '2026-11-30',
     side: 'avrupa',
     intro:
-      "Yeşilköy, Bakırköy'e bağlı ve merkezimize yakın bir sahil semti. Yeşilköy'de oto kurtarma, nöbetçi çekici ya da akü takviye için 7/24 telefonla veya WhatsApp'tan ulaşabilirsiniz.",
+      "Yeşilköy, Bakırköy'e bağlı bir sahil semti. Yeşilköy'de oto kurtarma, nöbetçi çekici ya da akü takviye için 7/24 telefonla veya WhatsApp'tan ulaşabilirsiniz.",
     areas: ['Yeşilköy sahil', 'Yeşilköy çarşı çevresi', 'Yeşilköy iç mahalleleri'],
     roads: ['E-5 (D100)', 'Yeşilköy sahil yolu', 'Florya–Ataköy bağlantısı'],
     situations: [
@@ -141,7 +141,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Zeytinburnu, Bakırköy'ün hemen doğusunda yer alıyor. Zeytinburnu oto çekici ve oto kurtarıcı ihtiyacınızda merkezimizden ekip yönlendiriyor; arıza ve kaza sonrası araç taşıma, akü takviye ve lastik değişimi hizmeti veriyoruz. Süre trafiğe ve konuma göre değişir.",
+      "Zeytinburnu, sahil yolu ile E-5 arasında, Kazlıçeşme ve Merkezefendi gibi semtleriyle yoğun bir ilçe. Zeytinburnu oto çekici ve oto kurtarıcı ihtiyacınızda 7/24 ekip yönlendiriyor; arıza ve kaza sonrası araç taşıma, akü takviye ve lastik değişimi hizmeti veriyoruz. Süre trafiğe ve konuma göre değişir.",
     areas: ["Merkezefendi", "Kazlıçeşme", "Sümer", "Veliefendi", "Telsiz", "Gökalp", "Çırpıcı"],
     roads: ['E-5 (D100) Zeytinburnu hattı', 'Kennedy Caddesi', 'Çırpıcı–Topkapı bağlantıları'],
     situations: [
@@ -159,7 +159,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Bahçelievler, Bakırköy'ün kuzeybatısında, merkezimize komşu bir ilçe. Bahçelievler'de en yakın çekici ya da acil yol yardım arıyorsanız Bakırköy'den ekip yönlendiriyoruz. Konumunuzu WhatsApp'tan göndermeniz yeterli.",
+      "Bahçelievler, E-5 ve Basın Ekspres hattında yer alan yoğun yerleşimli bir ilçe. Bahçelievler'de en yakın çekici ya da acil yol yardım arıyorsanız 7/24 ekip yönlendiriyoruz. Konumunuzu WhatsApp'tan göndermeniz yeterli.",
     areas: ["Yenibosna", "Şirinevler", "Soğanlı", "Kocasinan", "Siyavuşpaşa", "Hürriyet"],
     roads: ['E-5 (D100)', 'Basın Ekspres Yolu', 'TEM bağlantı yolları'],
     situations: [
@@ -177,7 +177,7 @@ export const REGIONS: RegionItem[] = [
     updatedAt: '2026-11-30',
     side: 'avrupa',
     intro:
-      "Sefaköy, Küçükçekmece'ye bağlı ve E-5 hattının önemli noktalarından biri. Sefaköy'de oto çekici, oto kurtarma ve akü takviyesi için Bakırköy merkezimizden ekip yönlendiriyoruz; E-5 üzerinde yolda kaldığınızda da arayabilirsiniz.",
+      "Sefaköy, Küçükçekmece'ye bağlı ve E-5 hattının önemli noktalarından biri. Sefaköy'de oto çekici, oto kurtarma ve akü takviyesi için 7/24 ekip yönlendiriyoruz; E-5 üzerinde yolda kaldığınızda da arayabilirsiniz.",
     areas: ['Sefaköy merkez', 'E-5 çevresi', 'Sefaköy iç mahalleleri'],
     roads: ['E-5 (D100)', 'Basın Ekspres Yolu', 'Küçükçekmece–Bakırköy hattı'],
     situations: [
@@ -195,7 +195,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Fatih'te dar sokaklar, tarihi yarımada trafiği ve yoğun park durumu araç kurtarmayı zorlaştırabiliyor. Fatih'te oto çekici ya da oto kurtarıcı gerektiğinde merkezimizden ekip yönlendiriyor, uygun ekipmanla araç taşıma ve yol yardım sağlıyoruz.",
+      "Fatih'te dar sokaklar, tarihi yarımada trafiği ve yoğun park durumu araç kurtarmayı zorlaştırabiliyor. Fatih'te oto çekici ya da oto kurtarıcı gerektiğinde 7/24 ekip yönlendiriyor, uygun ekipmanla araç taşıma ve yol yardım sağlıyoruz.",
     areas: ["Aksaray", "Laleli", "Sultanahmet", "Sirkeci", "Eminönü", "Balat", "Fener", "Çapa", "Vefa", "Karagümrük"],
     roads: ['Kennedy Caddesi (sahil yolu)', 'Vatan Caddesi', 'Millet Caddesi'],
     situations: [
@@ -213,7 +213,7 @@ export const REGIONS: RegionItem[] = [
     updatedAt: '2026-11-30',
     side: 'avrupa',
     intro:
-      "Cevizlibağ, Zeytinburnu'na bağlı ve Topkapı hattının hemen yakınında. Cevizlibağ'da acil çekici ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz. Süre trafik yoğunluğuna göre değişir.",
+      "Cevizlibağ, Zeytinburnu'na bağlı ve Topkapı hattının hemen yakınında. Cevizlibağ'da acil çekici ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz. Süre trafik yoğunluğuna göre değişir.",
     areas: ['Cevizlibağ merkez', 'Topkapı çevresi', 'Maltepe hattı'],
     roads: ['Millet Caddesi', 'Topkapı hattı', 'Cevizlibağ metrobüs durağı çevresi'],
     situations: [
@@ -231,7 +231,7 @@ export const REGIONS: RegionItem[] = [
     updatedAt: '2026-11-30',
     side: 'avrupa',
     intro:
-      "Merter, Güngören'e bağlı ve tekstil ile iş merkezleriyle yoğun bir bölge. Merter'de arızalanan, kaza yapan ya da aküsü biten araçlar için Bakırköy merkezimizden oto çekici, akü takviye ve yol yardım ekibi yönlendiriyoruz.",
+      "Merter, Güngören'e bağlı ve tekstil ile iş merkezleriyle yoğun bir bölge. Merter'de arızalanan, kaza yapan ya da aküsü biten araçlar için 7/24 oto çekici, akü takviye ve yol yardım ekibi yönlendiriyoruz.",
     areas: ['Merter merkez', 'Merter iş merkezleri çevresi', 'Güngören sınırı'],
     roads: ['E-5 (D100) hattı', 'Merter ana caddeleri'],
     situations: [
@@ -249,7 +249,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Küçükçekmece, Bakırköy'ün batısında geniş bir ilçe. Küçükçekmece'de araç arızası, kaza ve yolda kalma durumlarında Bakırköy merkezimizden ekip yönlendiriyor; oto çekici, oto kurtarıcı ve lastik değişimi hizmeti veriyoruz.",
+      "Küçükçekmece, göl kıyısından Halkalı ve Sefaköy'e uzanan geniş bir ilçe. Küçükçekmece'de araç arızası, kaza ve yolda kalma durumlarında 7/24 ekip yönlendiriyor; oto çekici, oto kurtarıcı ve lastik değişimi hizmeti veriyoruz.",
     areas: ["Halkalı", "Atakent", "Sefaköy", "Cennet", "Kanarya", "İnönü"],
     roads: ['E-5 (D100)', 'Basın Ekspres Yolu', 'Küçükçekmece sahil yolu'],
     situations: [
@@ -267,7 +267,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Güngören, Bakırköy'ün kuzeyinde yoğun yerleşimli bir ilçe. Güngören'de çekici ya da akü takviye arıyorsanız Bakırköy merkezimizden ekip yönlendiriyoruz. Konumunuzu WhatsApp'tan paylaşmanız süreci hızlandırır.",
+      "Güngören, Merter ve Haznedar gibi semtleriyle yoğun yerleşimli bir ilçe. Güngören'de çekici ya da akü takviye arıyorsanız 7/24 ekip yönlendiriyoruz. Konumunuzu WhatsApp'tan paylaşmanız süreci hızlandırır.",
     areas: ["Merter", "Tozkoparan", "Haznedar", "Güneştepe", "Gençosman", "Sanayi"],
     roads: ['E-5 ve TEM bağlantı yolları', 'Güngören ana caddeleri'],
     situations: [
@@ -285,7 +285,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Bayrampaşa, Fatih ve Zeytinburnu hattının kuzeyinde, sanayi ve ticaretin yoğun olduğu bir ilçe. Bayrampaşa'da oto kurtarma, kayar kasa çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Bayrampaşa, Fatih ve Zeytinburnu hattının kuzeyinde, sanayi ve ticaretin yoğun olduğu bir ilçe. Bayrampaşa'da oto kurtarma, kayar kasa çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Sağmalcılar", "Kartaltepe", "Terazidere", "Altıntepsi", "Yıldırım"],
     roads: ['E-5 ve TEM bağlantı yolları', 'Bayrampaşa ana caddeleri'],
     situations: [
@@ -303,7 +303,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Bağcılar, İstanbul'un en yoğun nüfuslu ilçelerinden biri. Bağcılar'da araç arızası, kaza ve yolda kalma durumlarında Bakırköy merkezimizden ekip yönlendiriyor; oto çekici, akü takviye ve acil yol yardım hizmeti veriyoruz.",
+      "Bağcılar, İstanbul'un en yoğun nüfuslu ilçelerinden biri. Bağcılar'da araç arızası, kaza ve yolda kalma durumlarında 7/24 ekip yönlendiriyor; oto çekici, akü takviye ve acil yol yardım hizmeti veriyoruz.",
     areas: ["Güneşli", "Mahmutbey", "Kirazlı", "Yüzyıl", "Bağlar", "Çınar"],
     roads: ['TEM bağlantı yolları', 'Mahmutbey hattı', 'Bağcılar ana caddeleri'],
     situations: [
@@ -321,7 +321,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Başakşehir; Bahçeşehir ve Kayaşehir'deki toplu konutları, İkitelli'deki sanayi bölgesi ve TEM bağlantılarıyla yoğun bir ilçe. Başakşehir'de oto çekici, oto kurtarıcı ya da kayar kasa çekici gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Başakşehir; Bahçeşehir ve Kayaşehir'deki toplu konutları, İkitelli'deki sanayi bölgesi ve TEM bağlantılarıyla yoğun bir ilçe. Başakşehir'de oto çekici, oto kurtarıcı ya da kayar kasa çekici gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Bahçeşehir", "Kayaşehir", "İkitelli", "Altınşehir", "Şamlar"],
     roads: ["TEM Otoyolu", "Kuzey Marmara Otoyolu bağlantısı", "Basın Ekspres Yolu"],
     situations: [
@@ -339,7 +339,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Arnavutköy, İstanbul Havalimanı'na ve Kuzey Marmara Otoyolu'na yakın, sanayi bölgeleriyle köy yerleşimlerinin bir arada olduğu geniş bir ilçe. Arnavutköy'de oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; ilçe geniş olduğu için varış süresi konuma göre değişir.",
+      "Arnavutköy, İstanbul Havalimanı'na ve Kuzey Marmara Otoyolu'na yakın, sanayi bölgeleriyle köy yerleşimlerinin bir arada olduğu geniş bir ilçe. Arnavutköy'de oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Arnavutköy Merkez", "Hadımköy", "Taşoluk", "Bolluca", "Haraççı", "Durusu"],
     roads: ["Kuzey Marmara Otoyolu", "İstanbul Havalimanı bağlantı yolları", "TEM Otoyolu Hadımköy bağlantısı"],
     situations: [
@@ -357,7 +357,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Avcılar, E-5 hattı üzerinde, Küçükçekmece Gölü ile Marmara kıyısı arasında yer alan yoğun bir ilçe. Avcılar'da çekici, oto kurtarma ya da lastik değişimi gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; E-5 üzerinde yolda kaldığınızda da arayabilirsiniz.",
+      "Avcılar, E-5 hattı üzerinde, Küçükçekmece Gölü ile Marmara kıyısı arasında yer alan yoğun bir ilçe. Avcılar'da çekici, oto kurtarma ya da lastik değişimi gerektiğinde 7/24 ekip yönlendiriyoruz; E-5 üzerinde yolda kaldığınızda da arayabilirsiniz.",
     areas: ["Ambarlı", "Cihangir", "Denizköşkler", "Gümüşpala", "Firuzköy", "Üniversite"],
     roads: ["E-5 (D100) Avcılar hattı", "Ambarlı liman yolu", "Haramidere bağlantısı"],
     situations: [
@@ -375,7 +375,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Beşiktaş, Boğaz kıyısındaki semtleri ve Levent'teki iş merkezleriyle trafiği gün boyu yoğun bir ilçe. Beşiktaş'ta oto çekici ya da acil yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; yoğun saatlerde varış süresi trafiğe göre değişir.",
+      "Beşiktaş, Boğaz kıyısındaki semtleri ve Levent'teki iş merkezleriyle trafiği gün boyu yoğun bir ilçe. Beşiktaş'ta oto çekici ya da acil yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; yoğun saatlerde varış süresi trafiğe göre değişir.",
     areas: ["Etiler", "Bebek", "Levent", "Ortaköy", "Arnavutköy", "Akatlar", "Kuruçeşme", "Gayrettepe"],
     roads: ["Barbaros Bulvarı", "Büyükdere Caddesi (Levent)", "Boğaz sahil yolu (Ortaköy–Bebek)", "Nispetiye Caddesi"],
     situations: [
@@ -393,7 +393,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Beylikdüzü, E-5 hattı boyunca uzanan, site ve toplu konutların yoğun olduğu bir ilçe. Beylikdüzü'nde akü takviye, oto çekici ya da lastik değişimi gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Beylikdüzü, E-5 hattı boyunca uzanan, site ve toplu konutların yoğun olduğu bir ilçe. Beylikdüzü'nde akü takviye, oto çekici ya da lastik değişimi gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Adnan Kahveci", "Gürpınar", "Yakuplu", "Kavaklı", "Barış", "Cumhuriyet"],
     roads: ["E-5 (D100) Beylikdüzü hattı", "TEM bağlantı yolları", "Metrobüs hattı çevresi"],
     situations: [
@@ -411,7 +411,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Beyoğlu'nda dar ve yokuşlu sokaklar, yaya bölgeleri ve yoğun trafik araç kurtarmayı zorlaştırabiliyor. Beyoğlu'nda oto kurtarıcı ya da çekici gerektiğinde Bakırköy merkezimizden ekip yönlendiriyor, araca ulaşılabilecek en uygun noktayı telefonda birlikte netleştiriyoruz.",
+      "Beyoğlu'nda dar ve yokuşlu sokaklar, yaya bölgeleri ve yoğun trafik araç kurtarmayı zorlaştırabiliyor. Beyoğlu'nda oto kurtarıcı ya da çekici gerektiğinde 7/24 ekip yönlendiriyor, araca ulaşılabilecek en uygun noktayı telefonda birlikte netleştiriyoruz.",
     areas: ["Taksim", "Cihangir", "Galata", "Karaköy", "Tophane", "Kasımpaşa", "İstiklal"],
     roads: ["Tarlabaşı Bulvarı", "Kasımpaşa–Hasköy yolu", "Karaköy–Tophane sahil hattı"],
     situations: [
@@ -429,7 +429,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Büyükçekmece, Marmara kıyısı boyunca uzanan, yazlık ve site bölgeleri olan bir ilçe. Büyükçekmece'de yol yardım, akü takviye ya da oto çekici gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe nedeniyle varış süresi konuma göre değişir.",
+      "Büyükçekmece, Marmara kıyısı boyunca uzanan, yazlık ve site bölgeleri olan bir ilçe. Büyükçekmece'de yol yardım, akü takviye ya da oto çekici gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Mimaroba", "Kumburgaz", "Mimarsinan", "Tepecik", "Celaliye", "Alkent 2000"],
     roads: ["E-5 (D100)", "TEM Otoyolu", "Kumburgaz sahil yolu"],
     situations: [
@@ -447,7 +447,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Çatalca, İstanbul'un kuzeybatısında köy yolları ve geniş kırsal alanlarıyla bilinen bir ilçe. Çatalca'da çekici, lastik değişimi ya da araç taşıma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için konumunuzu WhatsApp'tan paylaşmanız işi kolaylaştırır.",
+      "Çatalca, İstanbul'un kuzeybatısında köy yolları ve geniş kırsal alanlarıyla bilinen bir ilçe. Çatalca'da çekici, lastik değişimi ya da araç taşıma gerektiğinde 7/24 ekip yönlendiriyoruz; konumunuzu WhatsApp'tan paylaşmanız işi kolaylaştırır.",
     areas: ["Çatalca Merkez", "İnceğiz", "Karacaköy", "Subaşı", "Çiftlikköy"],
     roads: ["TEM Otoyolu", "Kuzey Marmara Otoyolu", "Çatalca köy yolları"],
     situations: [
@@ -465,7 +465,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Esenler, Bayrampaşa ile Bağcılar arasında, TEM bağlantılarına yakın yoğun yerleşimli bir ilçe. Esenler'de oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Esenler, Bayrampaşa ile Bağcılar arasında, TEM bağlantılarına yakın yoğun yerleşimli bir ilçe. Esenler'de oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Davutpaşa", "Menderes", "Turgut Reis", "Oruçreis", "Nine Hatun", "Tuna"],
     roads: ["TEM Otoyolu", "Davutpaşa Caddesi", "Esenler ana caddeleri"],
     situations: [
@@ -483,7 +483,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Esenyurt, İstanbul'un en kalabalık ilçelerinden biri; site ve toplu konutlar ile E-5 ve TEM bağlantıları trafiği yoğunlaştırıyor. Esenyurt'ta çekici ya da oto kurtarıcı arıyorsanız Bakırköy merkezimizden ekip yönlendiriyoruz. Aracınız çalışmıyorsa akü takviye, lastiğiniz patladıysa yol yardım hizmetiyle de yanınızdayız.",
+      "Esenyurt, İstanbul'un en kalabalık ilçelerinden biri; site ve toplu konutlar ile E-5 ve TEM bağlantıları trafiği yoğunlaştırıyor. Esenyurt'ta çekici ya da oto kurtarıcı arıyorsanız 7/24 ekip yönlendiriyoruz. Aracınız çalışmıyorsa akü takviye, lastiğiniz patladıysa yol yardım hizmetiyle de yanınızdayız.",
     areas: ["Mehterçeşme", "Saadetdere", "Esenkent", "Kıraç", "Balıkyolu", "Akçaburgaz", "Pınar"],
     roads: ["E-5 (D100)", "TEM Otoyolu", "Kıraç–Hadımköy yolu"],
     situations: [
@@ -501,7 +501,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Eyüpsultan, Haliç kıyısından Göktürk ve Kemerburgaz'a uzanan, hem yoğun yerleşim hem orman içi alanları olan geniş bir ilçe. Eyüpsultan'da oto çekici, yol yardım ya da lastik değişimi gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Eyüpsultan, Haliç kıyısından Göktürk ve Kemerburgaz'a uzanan, hem yoğun yerleşim hem orman içi alanları olan geniş bir ilçe. Eyüpsultan'da oto çekici, yol yardım ya da lastik değişimi gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Göktürk", "Kemerburgaz", "Alibeyköy", "Rami", "Yeşilpınar", "Eyüp Merkez", "Çırçır"],
     roads: ["TEM Otoyolu", "Haliç sahil yolu", "Göktürk–Kemerburgaz yolu"],
     situations: [
@@ -519,7 +519,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Gaziosmanpaşa, yokuşlu sokakları ve yoğun yerleşimiyle bilinen bir ilçe. Gaziosmanpaşa'da acil çekici, oto kurtarma ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Gaziosmanpaşa, yokuşlu sokakları ve yoğun yerleşimiyle bilinen bir ilçe. Gaziosmanpaşa'da acil çekici, oto kurtarma ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Küçükköy", "Karadeniz", "Bağlarbaşı", "Sarıgöl", "Mevlana", "Merkez"],
     roads: ["Eski Edirne Asfaltı", "TEM bağlantı yolları", "Gaziosmanpaşa ana caddeleri"],
     situations: [
@@ -537,7 +537,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Kâğıthane, Şişli ve Beşiktaş'ın iş merkezlerine komşu, konut ve ofis yapılarının iç içe olduğu bir ilçe. Kâğıthane'de oto çekici ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; yol yardım için de 7/24 arayabilirsiniz.",
+      "Kâğıthane, Şişli ve Beşiktaş'ın iş merkezlerine komşu, konut ve ofis yapılarının iç içe olduğu bir ilçe. Kâğıthane'de oto çekici ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; yol yardım için de arayabilirsiniz.",
     areas: ["Çağlayan", "Gültepe", "Seyrantepe", "Çeliktepe", "Nurtepe", "Hamidiye"],
     roads: ["TEM bağlantı yolları", "Cendere Yolu", "Kâğıthane ana caddeleri"],
     situations: [
@@ -555,7 +555,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Sarıyer; Boğaz kıyısı, Maslak'taki iş merkezleri ve Zekeriyaköy gibi orman içi yerleşimleri bir arada barındıran geniş bir ilçe. Sarıyer'de oto kurtarıcı, çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Sarıyer; Boğaz kıyısı, Maslak'taki iş merkezleri ve Zekeriyaköy gibi orman içi yerleşimleri bir arada barındıran geniş bir ilçe. Sarıyer'de oto kurtarıcı, çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Tarabya", "İstinye", "Yeniköy", "Emirgan", "Zekeriyaköy", "Maslak", "Büyükdere", "Rumelihisarı", "Bahçeköy"],
     roads: ["Büyükdere Caddesi (Maslak)", "Sarıyer sahil yolu", "FSM Köprüsü bağlantı yolları"],
     situations: [
@@ -573,7 +573,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Silivri, İstanbul'un batı ucunda sahil ve köy yerleşimleri olan geniş bir ilçe. Silivri'de oto çekici, araç taşıma ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma göre değişir.",
+      "Silivri, İstanbul'un batı ucunda sahil ve köy yerleşimleri olan geniş bir ilçe. Silivri'de oto çekici, araç taşıma ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Silivri Merkez", "Selimpaşa", "Gümüşyaka", "Kavaklı", "Ortaköy", "Değirmenköy"],
     roads: ["E-5 (D100)", "TEM Otoyolu", "Silivri sahil yolu"],
     situations: [
@@ -591,7 +591,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Sultangazi, Eski Edirne Asfaltı boyunca uzanan yoğun yerleşimli bir ilçe. Sultangazi'de çekici, oto kurtarma ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz.",
+      "Sultangazi, Eski Edirne Asfaltı boyunca uzanan yoğun yerleşimli bir ilçe. Sultangazi'de çekici, oto kurtarma ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz.",
     areas: ["Cebeci", "Gazi", "Habibler", "İsmetpaşa", "50. Yıl", "Uğur Mumcu"],
     roads: ["Eski Edirne Asfaltı", "TEM bağlantı yolları", "Sultangazi ana caddeleri"],
     situations: [
@@ -609,7 +609,7 @@ export const REGIONS: RegionItem[] = [
     side: 'avrupa',
     updatedAt: '2026-11-30',
     intro:
-      "Şişli, Mecidiyeköy ve Nişantaşı gibi iş ve alışveriş bölgeleriyle trafiği gün boyu yoğun bir ilçe. Şişli'de oto çekici ya da acil yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; yoğun saatlerde varış süresi trafiğe göre değişir.",
+      "Şişli, Mecidiyeköy ve Nişantaşı gibi iş ve alışveriş bölgeleriyle trafiği gün boyu yoğun bir ilçe. Şişli'de oto çekici ya da acil yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; yoğun saatlerde varış süresi trafiğe göre değişir.",
     areas: ["Nişantaşı", "Teşvikiye", "Mecidiyeköy", "Bomonti", "Kurtuluş", "Feriköy", "Osmanbey", "Pangaltı"],
     roads: ["Büyükdere Caddesi", "Halaskargazi Caddesi", "E-5 Mecidiyeköy hattı"],
     situations: [
@@ -627,7 +627,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Ataşehir, finans merkezi ve yüksek konut projeleriyle Anadolu Yakası'nın yoğun ilçelerinden biri. Ataşehir oto çekici, akü takviye ve yol yardım ihtiyacınızda Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Ataşehir, finans merkezi ve yüksek konut projeleriyle Anadolu Yakası'nın yoğun ilçelerinden biri. Ataşehir oto çekici, akü takviye ve yol yardım ihtiyacınızda 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["İçerenköy", "Kayışdağı", "Küçükbakkalköy", "Barbaros", "Atatürk", "Yeni Sahra", "Ferhatpaşa"],
     roads: ["TEM Otoyolu", "D100 (E-5)", "Kayışdağı Caddesi"],
     situations: [
@@ -645,7 +645,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Beykoz, Boğaz kıyısından Riva ve Polonezköy'e uzanan, orman ve köy yolları olan geniş bir ilçe. Beykoz'da çekici, lastik değişimi ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe ve konuma göre değişir.",
+      "Beykoz, Boğaz kıyısından Riva ve Polonezköy'e uzanan, orman ve köy yolları olan geniş bir ilçe. Beykoz'da çekici, lastik değişimi ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Kavacık", "Çubuklu", "Paşabahçe", "Anadolu Hisarı", "Kanlıca", "Riva", "Polonezköy", "Çavuşbaşı"],
     roads: ["Beykoz sahil yolu", "FSM Köprüsü bağlantısı (Kavacık)", "Riva ve Polonezköy yolları"],
     situations: [
@@ -663,7 +663,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Çekmeköy, Anadolu Yakası'nın kuzeyinde site yerleşimleri ile orman alanlarının bir arada olduğu bir ilçe. Çekmeköy'de oto kurtarıcı ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Çekmeköy, Anadolu Yakası'nın kuzeyinde site yerleşimleri ile orman alanlarının bir arada olduğu bir ilçe. Çekmeköy'de oto kurtarıcı ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Alemdağ", "Taşdelen", "Ömerli", "Çekmeköy Merkez", "Reşadiye"],
     roads: ["Alemdağ Caddesi", "Kuzey Marmara Otoyolu bağlantısı", "Taşdelen yolu"],
     situations: [
@@ -681,7 +681,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Kadıköy, Bağdat Caddesi ve sahil hattıyla Anadolu Yakası'nın en hareketli ilçelerinden biri. Kadıköy oto çekici ve acil yol yardım ihtiyacınızda Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir. Arıza, kaza ya da kayar kasa çekici gerektiren durumlarda da arayabilirsiniz.",
+      "Kadıköy, Bağdat Caddesi ve sahil hattıyla Anadolu Yakası'nın en hareketli ilçelerinden biri. Kadıköy oto çekici ve acil yol yardım ihtiyacınızda 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir. Arıza, kaza ya da kayar kasa çekici gerektiren durumlarda da arayabilirsiniz.",
     areas: ["Moda", "Fenerbahçe", "Caddebostan", "Bostancı", "Suadiye", "Erenköy", "Göztepe", "Kozyatağı", "Acıbadem", "Hasanpaşa"],
     roads: ["Bağdat Caddesi", "D100 (E-5)", "Fahrettin Kerim Gökay Caddesi"],
     situations: [
@@ -699,7 +699,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Kartal, sahil hattından Yakacık'a uzanan yerleşimleriyle D100 üzerinde yoğun bir ilçe. Kartal'da oto çekici, oto kurtarma ya da lastik değişimi gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Kartal, sahil hattından Yakacık'a uzanan yerleşimleriyle D100 üzerinde yoğun bir ilçe. Kartal'da oto çekici, oto kurtarma ya da lastik değişimi gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Yakacık", "Soğanlık", "Cevizli", "Orhantepe", "Kordonboyu", "Uğur Mumcu", "Esentepe"],
     roads: ["D100 (E-5)", "TEM Otoyolu", "Kartal sahil yolu"],
     situations: [
@@ -717,7 +717,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Maltepe, sahil dolgu alanı ve D100 çevresindeki yoğun yerleşimiyle Anadolu Yakası'nın büyük ilçelerinden biri. Maltepe'de çekici, akü takviye ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Maltepe, sahil dolgu alanı ve D100 çevresindeki yoğun yerleşimiyle Anadolu Yakası'nın büyük ilçelerinden biri. Maltepe'de çekici, akü takviye ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Küçükyalı", "İdealtepe", "Altıntepe", "Zümrütevler", "Bağlarbaşı", "Cevizli", "Dragos"],
     roads: ["D100 (E-5)", "Maltepe sahil yolu", "Bağdat Caddesi"],
     situations: [
@@ -735,7 +735,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Pendik, Sabiha Gökçen Havalimanı'na ve Kurtköy'e yakın, sahil ile sanayi bölgelerini bir arada barındıran büyük bir ilçe. Pendik'te oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Pendik, Sabiha Gökçen Havalimanı'na ve Kurtköy'e yakın, sahil ile sanayi bölgelerini bir arada barındıran büyük bir ilçe. Pendik'te oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Kurtköy", "Yenişehir", "Kaynarca", "Çamçeşme", "Güzelyalı", "Esenyalı", "Velibaba", "Pendik Merkez"],
     roads: ["D100 (E-5)", "TEM Otoyolu", "Sabiha Gökçen Havalimanı yolu"],
     situations: [
@@ -753,7 +753,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Sancaktepe, Samandıra ve Sarıgazi çevresinde gelişen yoğun yerleşimli bir ilçe. Sancaktepe'de oto kurtarıcı, çekici ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Sancaktepe, Samandıra ve Sarıgazi çevresinde gelişen yoğun yerleşimli bir ilçe. Sancaktepe'de oto kurtarıcı, çekici ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Samandıra", "Sarıgazi", "Yenidoğan", "Meclis", "Abdurrahmangazi"],
     roads: ["TEM bağlantı yolları", "Samandıra–Sarıgazi yolu", "Sancaktepe ana caddeleri"],
     situations: [
@@ -771,7 +771,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Sultanbeyli, TEM'e yakın, Fatih Bulvarı çevresinde gelişmiş yoğun yerleşimli bir ilçe. Sultanbeyli'de acil çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Sultanbeyli, TEM'e yakın, Fatih Bulvarı çevresinde gelişmiş yoğun yerleşimli bir ilçe. Sultanbeyli'de acil çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Sultanbeyli Merkez", "Mecidiye", "Battalgazi", "Hasanpaşa", "Turgut Reis"],
     roads: ["TEM Otoyolu", "Fatih Bulvarı", "Sultanbeyli ana caddeleri"],
     situations: [
@@ -789,7 +789,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Şile, Karadeniz kıyısında Ağva ile birlikte yazlık ve kırsal yerleşimleri olan bir ilçe. Şile'de çekici, araç taşıma ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun ve köprü geçişi olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Şile, Karadeniz kıyısında Ağva ile birlikte yazlık ve kırsal yerleşimleri olan bir ilçe. Şile'de çekici, araç taşıma ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Şile Merkez", "Ağva", "Kabakoz", "Alacalı", "Sahilköy", "Kumbaba"],
     roads: ["Şile yolu", "Ağva yolu", "Şile köy yolları"],
     situations: [
@@ -807,7 +807,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Tuzla, tersaneleri, sanayi bölgeleri ve sahil yerleşimleriyle Anadolu Yakası'nın doğu ucunda bir ilçe. Tuzla'da oto çekici, kayar kasa çekici ya da oto kurtarma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe ve köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Tuzla, tersaneleri, sanayi bölgeleri ve sahil yerleşimleriyle Anadolu Yakası'nın doğu ucunda bir ilçe. Tuzla'da oto çekici, kayar kasa çekici ya da oto kurtarma gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["İçmeler", "Aydınlı", "Orhanlı", "Tepeören", "Postane", "Yayla", "Şifa", "Evliya Çelebi"],
     roads: ["D100 (E-5)", "TEM Otoyolu", "Tuzla sahil yolu"],
     situations: [
@@ -825,7 +825,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Ümraniye, Dudullu sanayi bölgesi ve iş merkezleriyle TEM'e yakın yoğun bir ilçe. Ümraniye'de oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Ümraniye, Dudullu sanayi bölgesi ve iş merkezleriyle TEM'e yakın yoğun bir ilçe. Ümraniye'de oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Çakmak", "Atakent", "Ihlamurkuyu", "Dudullu", "Şerifali", "Site", "Yamanevler", "Armağanevler"],
     roads: ["TEM Otoyolu", "Alemdağ Caddesi", "Dudullu bağlantı yolları"],
     situations: [
@@ -843,7 +843,7 @@ export const REGIONS: RegionItem[] = [
     side: 'anadolu',
     updatedAt: '2026-11-30',
     intro:
-      "Üsküdar, Boğaz kıyısındaki tarihi semtleri ve Altunizade gibi iş bölgeleriyle köprü bağlantılarının merkezinde bir ilçe. Üsküdar'da çekici ya da acil yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi nedeniyle varış süresi trafiğe göre değişir.",
+      "Üsküdar, Boğaz kıyısındaki tarihi semtleri ve Altunizade gibi iş bölgeleriyle köprü bağlantılarının merkezinde bir ilçe. Üsküdar'da çekici ya da acil yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Çengelköy", "Kuzguncuk", "Beylerbeyi", "Kandilli", "Acıbadem", "Altunizade", "Bağlarbaşı", "Bulgurlu", "Ünalan", "Kısıklı"],
     roads: ["Boğaz sahil yolu (Beylerbeyi–Çengelköy)", "15 Temmuz Şehitler Köprüsü bağlantısı", "Altunizade bağlantı yolları"],
     situations: [
@@ -862,7 +862,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: "Kocaeli",
     intro:
-      "Kocaeli; İzmit merkezli, sanayi bölgeleri ve İstanbul'a bağlanan otoyollarıyla Marmara'nın en yoğun illerinden biri. Kocaeli'nde oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe nedeniyle varış süresi konuma ve trafiğe göre değişir. Kocaeli'nden İstanbul'a araç taşıma için de arayabilirsiniz.",
+      "Kocaeli; İzmit merkezli, sanayi bölgeleri ve İstanbul'a bağlanan otoyollarıyla Marmara'nın en yoğun illerinden biri. Kocaeli'nde oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir. Kocaeli'nden İstanbul'a araç taşıma için de arayabilirsiniz.",
     areas: ["İzmit", "Derince", "Körfez", "Gölcük", "Kartepe", "Başiskele", "Darıca", "Çayırova", "Dilovası"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "Kuzey Marmara Otoyolu", "Osmangazi Köprüsü bağlantısı"],
     situations: [
@@ -881,7 +881,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: "Kocaeli",
     intro:
-      "Gebze, İstanbul sınırında, organize sanayi bölgeleri ve otoyol bağlantılarıyla Kocaeli'nin en yoğun ilçelerinden biri. Gebze'de oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Gebze, İstanbul sınırında, organize sanayi bölgeleri ve otoyol bağlantılarıyla Kocaeli'nin en yoğun ilçelerinden biri. Gebze'de oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Gebze Merkez", "Güzeller", "Sultan Orhan", "Beylikbağı", "Mevlana", "Pelitli", "Gebze OSB"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "Kuzey Marmara Otoyolu", "İstanbul–İzmir Otoyolu (Osmangazi Köprüsü yönü)"],
     situations: [
@@ -900,7 +900,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "İzmit, Kocaeli'nin merkezi; körfez kıyısı, sanayi bölgeleri ve D100 ile TEM bağlantılarıyla ilin en yoğun ilçelerinden biri. İzmit'te oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir. İzmit'ten İstanbul'a araç taşıma için de arayabilirsiniz.",
+      "İzmit, Kocaeli'nin merkezi; körfez kıyısı, sanayi bölgeleri ve D100 ile TEM bağlantılarıyla ilin en yoğun ilçelerinden biri. İzmit'te oto çekici, oto kurtarıcı ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir. İzmit'ten İstanbul'a araç taşıma için de arayabilirsiniz.",
     areas: ["Yahya Kaptan", "Alikahya", "Kuruçeşme", "Yenidoğan", "Kozluk", "Cedit"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "İzmit sahil yolu"],
     situations: [
@@ -919,7 +919,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Darıca, İstanbul sınırına yakın, sahil ve yoğun konut bölgeleriyle Gebze'ye komşu bir ilçe. Darıca'da çekici, akü takviye ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Darıca, İstanbul sınırına yakın, sahil ve yoğun konut bölgeleriyle Gebze'ye komşu bir ilçe. Darıca'da çekici, akü takviye ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Bayramoğlu", "Osmangazi", "Nenehatun", "Bağlarbaşı", "Sırasöğütler", "Kazım Karabekir"],
     roads: ["Darıca sahil yolu", "Darıca–Gebze yolu", "D100 (E-5) bağlantısı"],
     situations: [
@@ -938,7 +938,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Çayırova, Şekerpınar ve Akse çevresindeki lojistik ve sanayi alanlarıyla Gebze ile Tuzla arasında yer alan bir ilçe. Çayırova'da oto çekici ya da kayar kasa çekici gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Çayırova, Şekerpınar ve Akse çevresindeki lojistik ve sanayi alanlarıyla Gebze ile Tuzla arasında yer alan bir ilçe. Çayırova'da oto çekici ya da kayar kasa çekici gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Akse", "Şekerpınar", "Özgürlük", "Yenimahalle", "Emek", "Cumhuriyet"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "Şekerpınar bağlantısı"],
     situations: [
@@ -957,7 +957,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Dilovası, organize sanayi bölgesi ve Osmangazi Köprüsü bağlantısıyla Kocaeli'nin önemli sanayi ilçelerinden biri. Dilovası'nda kayar kasa çekici, oto kurtarma ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Dilovası, organize sanayi bölgesi ve Osmangazi Köprüsü bağlantısıyla Kocaeli'nin önemli sanayi ilçelerinden biri. Dilovası'nda kayar kasa çekici, oto kurtarma ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Tavşancıl", "Diliskelesi", "Çerkeşli", "Köseler", "Demirciler"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "Osmangazi Köprüsü bağlantısı"],
     situations: [
@@ -976,7 +976,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Körfez, Hereke ve Yarımca'yı kapsayan, rafineri ve liman bölgeleriyle körfez kıyısında bir ilçe. Körfez'de oto çekici, oto kurtarıcı ya da lastik değişimi gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Körfez, Hereke ve Yarımca'yı kapsayan, rafineri ve liman bölgeleriyle körfez kıyısında bir ilçe. Körfez'de oto çekici, oto kurtarıcı ya da lastik değişimi gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Hereke", "Yarımca", "Kirazlıyalı", "Tütünçiftlik", "Güney", "Kuzey"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "Hereke sahil yolu"],
     situations: [
@@ -995,7 +995,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Derince, limanı ve İzmit'e bitişik konumuyla körfezin kuzey kıyısında bir ilçe. Derince'de çekici, akü takviye ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Derince, limanı ve İzmit'e bitişik konumuyla körfezin kuzey kıyısında bir ilçe. Derince'de çekici, akü takviye ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Çenedağ", "Yenikent", "Çınarlı", "İbni Sina", "Dumlupınar", "Tahtalı"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "Derince liman yolu"],
     situations: [
@@ -1014,7 +1014,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Gölcük, körfezin güney kıyısında, tersane ve sahil yerleşimleriyle bilinen bir ilçe. Gölcük'te oto çekici, lastik değişimi ya da araç taşıma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Gölcük, körfezin güney kıyısında, tersane ve sahil yerleşimleriyle bilinen bir ilçe. Gölcük'te oto çekici, lastik değişimi ya da araç taşıma gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Değirmendere", "Halıdere", "İhsaniye", "Ulaşlı", "Donanma", "Yazlık"],
     roads: ["İzmit–Gölcük sahil yolu", "Gölcük ana caddeleri", "Karamürsel yönü sahil yolu"],
     situations: [
@@ -1033,7 +1033,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Kartepe, Maşukiye ve kayak merkezi yoluyla bilinen, köy ve yayla yollarının da bulunduğu bir ilçe. Kartepe'de oto kurtarıcı, çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Kartepe, Maşukiye ve kayak merkezi yoluyla bilinen, köy ve yayla yollarının da bulunduğu bir ilçe. Kartepe'de oto kurtarıcı, çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Köseköy", "Uzuntarla", "Maşukiye", "Arslanbey", "Suadiye", "Uzunçiftlik"],
     roads: ["D100 (E-5)", "TEM (Anadolu Otoyolu)", "Kartepe kayak merkezi yolu"],
     situations: [
@@ -1052,7 +1052,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Başiskele, körfezin güneydoğusunda, Yuvacık Barajı ve sahil yerleşimleriyle İzmit'e komşu bir ilçe. Başiskele'de akü takviye, oto çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; köprü geçişi ve mesafe nedeniyle varış süresi trafiğe göre değişir.",
+      "Başiskele, körfezin güneydoğusunda, Yuvacık Barajı ve sahil yerleşimleriyle İzmit'e komşu bir ilçe. Başiskele'de akü takviye, oto çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Yeniköy", "Kullar", "Bahçecik", "Seymen", "Yuvacık"],
     roads: ["Başiskele sahil yolu", "Yuvacık yolu", "İzmit bağlantı yolları"],
     situations: [
@@ -1071,7 +1071,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Karamürsel, körfezin güney kıyısında, Yalova yolu üzerinde sahil ve köy yerleşimleri olan bir ilçe. Karamürsel'de çekici, araç taşıma ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Karamürsel, körfezin güney kıyısında, Yalova yolu üzerinde sahil ve köy yerleşimleri olan bir ilçe. Karamürsel'de çekici, araç taşıma ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Karamürsel Merkez", "Ereğli", "Yalakdere", "Kayacık"],
     roads: ["Karamürsel–Yalova yolu", "Karamürsel sahil yolu", "Gölcük bağlantısı"],
     situations: [
@@ -1090,7 +1090,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Kocaeli',
     intro:
-      "Kandıra, Kocaeli'nin Karadeniz kıyısındaki, Kerpe ve Kefken gibi sahil köyleriyle bilinen geniş bir ilçe. Kandıra'da oto çekici, lastik değişimi ya da araç taşıma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun ve kırsal yollar olduğu için varış süresi konuma göre değişir.",
+      "Kandıra, Kocaeli'nin Karadeniz kıyısındaki, Kerpe ve Kefken gibi sahil köyleriyle bilinen geniş bir ilçe. Kandıra'da oto çekici, lastik değişimi ya da araç taşıma gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Kandıra Merkez", "Kerpe", "Kefken", "Cebeci", "Bağırganlı"],
     roads: ["Kandıra–İzmit yolu", "Kerpe–Kefken sahil yolu", "Kandıra köy yolları"],
     situations: [
@@ -1109,7 +1109,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: "Tekirdağ",
     intro:
-      "Tekirdağ; Süleymanpaşa merkezi, Çorlu ve Çerkezköy'deki sanayi bölgeleri ve Marmara kıyısındaki yerleşimleriyle İstanbul'un batısında geniş bir il. Tekirdağ'da oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma göre değişir. Tekirdağ'dan İstanbul'a araç taşıma için de arayabilirsiniz.",
+      "Tekirdağ; Süleymanpaşa merkezi, Çorlu ve Çerkezköy'deki sanayi bölgeleri ve Marmara kıyısındaki yerleşimleriyle İstanbul'un batısında geniş bir il. Tekirdağ'da oto çekici, kayar kasa çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir. Tekirdağ'dan İstanbul'a araç taşıma için de arayabilirsiniz.",
     areas: ["Süleymanpaşa", "Çorlu", "Çerkezköy", "Kapaklı", "Ergene", "Marmaraereğlisi", "Saray"],
     roads: ["D100 (E-5) Çorlu hattı", "TEM (Avrupa Otoyolu)", "Kınalı–Tekirdağ yolu (D110)"],
     situations: [
@@ -1128,7 +1128,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Süleymanpaşa, Tekirdağ'ın merkez ilçesi; sahil şeridi, Kumbağ ve Barbaros gibi yazlık bölgeleriyle bilinir. Süleymanpaşa'da oto çekici, akü takviye ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Süleymanpaşa, Tekirdağ'ın merkez ilçesi; sahil şeridi, Kumbağ ve Barbaros gibi yazlık bölgeleriyle bilinir. Süleymanpaşa'da oto çekici, akü takviye ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Hürriyet", "Aydoğdu", "Ertuğrul", "100. Yıl", "Değirmenaltı", "Kumbağ", "Barbaros"],
     roads: ["Kınalı–Tekirdağ yolu (D110)", "Tekirdağ sahil yolu", "Tekirdağ–Malkara yolu"],
     situations: [
@@ -1147,7 +1147,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Çorlu, D100 üzerinde, sanayi bölgeleri ve yoğun yerleşimiyle Tekirdağ'ın en kalabalık ilçelerinden biri. Çorlu'da oto çekici, kayar kasa çekici ya da oto kurtarma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir. Çorlu'dan İstanbul'a araç taşıma için de arayabilirsiniz.",
+      "Çorlu, D100 üzerinde, sanayi bölgeleri ve yoğun yerleşimiyle Tekirdağ'ın en kalabalık ilçelerinden biri. Çorlu'da oto çekici, kayar kasa çekici ya da oto kurtarma gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir. Çorlu'dan İstanbul'a araç taşıma için de arayabilirsiniz.",
     areas: ["Reşadiye", "Kazımiye", "Muhittin", "Hatip", "Şeyhsinan", "Önerler", "Hıdırağa"],
     roads: ["D100 (E-5) Çorlu hattı", "TEM bağlantı yolları", "Çorlu–Çerkezköy yolu"],
     situations: [
@@ -1166,7 +1166,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Çerkezköy, organize sanayi bölgesi ve fabrikalarıyla Tekirdağ'ın önemli sanayi merkezlerinden biri. Çerkezköy'de kayar kasa çekici, oto kurtarıcı ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Çerkezköy, organize sanayi bölgesi ve fabrikalarıyla Tekirdağ'ın önemli sanayi merkezlerinden biri. Çerkezköy'de kayar kasa çekici, oto kurtarıcı ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Gazi Osman Paşa", "Fatih", "Cumhuriyet", "Kızılpınar", "Veliköy", "Çerkezköy OSB"],
     roads: ["Çorlu–Çerkezköy yolu", "TEM bağlantı yolları", "Çerkezköy–Saray yolu"],
     situations: [
@@ -1185,7 +1185,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Kapaklı, Çerkezköy'e bitişik, sanayi çalışanlarının yoğun yaşadığı hızla büyümüş bir ilçe. Kapaklı'da oto çekici, akü takviye ya da lastik değişimi gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Kapaklı, Çerkezköy'e bitişik, sanayi çalışanlarının yoğun yaşadığı hızla büyümüş bir ilçe. Kapaklı'da oto çekici, akü takviye ya da lastik değişimi gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Bahçelievler", "İsmet Paşa", "Atatürk", "Karaağaç", "Pınarça"],
     roads: ["Çerkezköy–Kapaklı yolu", "TEM bağlantı yolları", "Kapaklı ana caddeleri"],
     situations: [
@@ -1204,7 +1204,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Ergene, Çorlu'ya komşu, organize sanayi bölgeleri ve D100 bağlantısıyla sanayinin yoğun olduğu bir ilçe. Ergene'de kayar kasa çekici, oto çekici ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Ergene, Çorlu'ya komşu, organize sanayi bölgeleri ve D100 bağlantısıyla sanayinin yoğun olduğu bir ilçe. Ergene'de kayar kasa çekici, oto çekici ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Velimeşe", "Ulaş", "Marmaracık", "Misinli", "Vakıflar", "Yeşiltepe"],
     roads: ["D100 (E-5)", "Ergene OSB yolları", "Çorlu bağlantı yolları"],
     situations: [
@@ -1223,7 +1223,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Marmaraereğlisi, Tekirdağ ile Silivri arasında, yazlık siteleri ve sahil yerleşimleriyle bilinen bir ilçe. Marmaraereğlisi'nde yol yardım, akü takviye ya da oto çekici gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Marmaraereğlisi, Tekirdağ ile Silivri arasında, yazlık siteleri ve sahil yerleşimleriyle bilinen bir ilçe. Marmaraereğlisi'nde yol yardım, akü takviye ya da oto çekici gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Marmaraereğlisi Merkez", "Yeniçiftlik", "Sultanköy", "Çeşmeli"],
     roads: ["Kınalı–Tekirdağ yolu (D110)", "Marmaraereğlisi sahil yolu", "Çorlu bağlantısı"],
     situations: [
@@ -1242,7 +1242,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Saray, Tekirdağ'ın kuzeyinde, Vize yönüne uzanan köy ve tarım alanlarıyla geniş bir ilçe. Saray'da çekici, lastik değişimi ya da araç taşıma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Saray, Tekirdağ'ın kuzeyinde, Vize yönüne uzanan köy ve tarım alanlarıyla geniş bir ilçe. Saray'da çekici, lastik değişimi ya da araç taşıma gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Saray Merkez", "Büyükyoncalı", "Küçükyoncalı"],
     roads: ["Çerkezköy–Saray yolu", "Saray–Vize yolu", "Saray köy yolları"],
     situations: [
@@ -1261,7 +1261,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Malkara, Tekirdağ'ın batısında, Keşan yönüne giden yol üzerinde köy yerleşimleri geniş bir ilçe. Malkara'da oto çekici, araç taşıma ya da yol yardım gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Malkara, Tekirdağ'ın batısında, Keşan yönüne giden yol üzerinde köy yerleşimleri geniş bir ilçe. Malkara'da oto çekici, araç taşıma ya da yol yardım gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Malkara Merkez", "Kozyörük"],
     roads: ["Tekirdağ–Malkara yolu (D110)", "Malkara–Keşan yolu", "Malkara köy yolları"],
     situations: [
@@ -1280,7 +1280,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Muratlı, Tekirdağ ile Çorlu arasında, tarım alanları ve köy yerleşimleri olan bir ilçe. Muratlı'da çekici, oto kurtarma ya da akü takviye gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Muratlı, Tekirdağ ile Çorlu arasında, tarım alanları ve köy yerleşimleri olan bir ilçe. Muratlı'da çekici, oto kurtarma ya da akü takviye gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Muratlı Merkez", "Yeşilsırt"],
     roads: ["Tekirdağ–Muratlı yolu", "Çorlu–Muratlı yolu", "Muratlı köy yolları"],
     situations: [
@@ -1299,7 +1299,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Hayrabolu, Tekirdağ'ın iç kesiminde, tarım alanları ve köy yollarıyla geniş bir ilçe. Hayrabolu'da oto çekici, lastik değişimi ya da araç taşıma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Hayrabolu, Tekirdağ'ın iç kesiminde, tarım alanları ve köy yollarıyla geniş bir ilçe. Hayrabolu'da oto çekici, lastik değişimi ya da araç taşıma gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Hayrabolu Merkez"],
     roads: ["Tekirdağ–Hayrabolu yolu", "Hayrabolu köy yolları"],
     situations: [
@@ -1318,7 +1318,7 @@ export const REGIONS: RegionItem[] = [
     side: 'il-disi',
     province: 'Tekirdağ',
     intro:
-      "Şarköy, Marmara kıyısında Mürefte ve Hoşköy gibi bağ ve sahil yerleşimleriyle bilinen bir ilçe. Şarköy'de çekici, yol yardım ya da araç taşıma gerektiğinde Bakırköy merkezimizden ekip yönlendiriyoruz; mesafe uzun olduğu için varış süresi konuma ve trafiğe göre değişir.",
+      "Şarköy, Marmara kıyısında Mürefte ve Hoşköy gibi bağ ve sahil yerleşimleriyle bilinen bir ilçe. Şarköy'de çekici, yol yardım ya da araç taşıma gerektiğinde 7/24 ekip yönlendiriyoruz; varış süresi trafiğe ve konuma göre değişir.",
     areas: ["Şarköy Merkez", "Mürefte", "Hoşköy", "Gaziköy"],
     roads: ["Tekirdağ–Şarköy yolu", "Şarköy sahil yolu", "Mürefte yolu"],
     situations: [

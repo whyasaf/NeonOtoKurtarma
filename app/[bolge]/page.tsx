@@ -45,9 +45,11 @@ export default async function RegionPage({ params }: RegionPageProps) {
   const region = getRegion(bolge);
   if (!region) notFound();
 
-  const baseLine = region.isHome
-    ? `Merkezimiz ${region.district}'de olduğu için bu bölgeye doğrudan ekip yönlendiriyoruz.`
-    : `Bakırköy merkezimizden ${region.name} bölgesine ekip yönlendiriyoruz.`;
+  // Only the Bakırköy page talks about our base; every other page stays about its own area.
+  const baseLine =
+    region.slug === 'bakirkoy-cekici'
+      ? 'Merkezimiz Bakırköy\'de olduğu için bu bölgeye doğrudan ekip yönlendiriyoruz.'
+      : `${region.areas.slice(0, 3).join(', ')} başta olmak üzere ${region.name} genelinde 7/24 hizmet veriyoruz.`;
 
   const faqs = [
     {
@@ -60,7 +62,7 @@ export default async function RegionPage({ params }: RegionPageProps) {
     },
     {
       question: `${region.name} için 7/24 hizmet var mı?`,
-      answer: `Evet. ${region.name} için gece ve hafta sonu dahil 7/24 oto kurtarma ve yol yardım hizmeti veriyoruz. ${baseLine}`,
+      answer: `Evet. ${locative(region.name)} gece, hafta sonu ve resmi tatiller dahil 7/24 çekici ve yol yardım hizmeti veriyoruz.`,
     },
     {
       question: `${locative(region.name)} hangi hizmetleri alabilirim?`,
