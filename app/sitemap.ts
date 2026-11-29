@@ -25,7 +25,7 @@ const routes: { path: string; lastModified: string; priority: number; changeFreq
   })),
   ...REGIONS.map((region) => ({
     path: `/${region.slug}`,
-    lastModified: '2026-10-25',
+    lastModified: region.updatedAt ?? '2026-10-25',
     priority: 0.7,
     changeFrequency: 'monthly' as const,
   })),
