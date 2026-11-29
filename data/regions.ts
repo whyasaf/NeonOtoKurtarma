@@ -230,7 +230,7 @@ export const REGIONS: RegionItem[] = [
       'Göl ve sahil çevresinde park halinde kalan araçlar',
       'Geniş site bölgelerinde aküsü biten araçlar',
     ],
-    neighbors: ['sefakoy-cekici', 'florya-cekici', 'bahcelievler-cekici', 'bakirkoy-cekici'],
+    neighbors: ['sefakoy-cekici', 'florya-cekici', 'bahcelievler-cekici', 'bakirkoy-cekici', 'basaksehir-cekici'],
   },
   {
     slug: 'gungoren-cekici',
@@ -278,7 +278,53 @@ export const REGIONS: RegionItem[] = [
       'Ana arterlerde ve TEM bağlantılarında arıza ve kaza',
       'İş merkezi ve sanayi çevresinde bloke olan araçlar',
     ],
-    neighbors: ['gungoren-cekici', 'merter-cekici', 'bayrampasa-cekici', 'bahcelievler-cekici'],
+    neighbors: ['gungoren-cekici', 'merter-cekici', 'bayrampasa-cekici', 'bahcelievler-cekici', 'basaksehir-cekici'],
+  },
+  {
+    slug: 'basaksehir-cekici',
+    name: 'Başakşehir',
+    district: 'Başakşehir',
+    isHome: false,
+    intro:
+      "Başakşehir, modern toplu konutları, sanayi siteleri ve TEM bağlantılarıyla İstanbul'un en hızlı büyüyen bölgelerinden biri. Başakşehir'de yolda kalan, arıza yapan ya da kaza geçiren araçlar için Bakırköy merkezimizden hızlıca çekici yönlendiriyoruz. 7/24 telefonla arayabilir veya WhatsApp üzerinden konumunuzu paylaşabilirsiniz.",
+    areas: ['Başakşehir Merkez', 'Bahçeşehir 1. Kısım', 'Bahçeşehir 2. Kısım', 'İkitelli OSB', 'Kayaşehir', 'Şahintepe', 'Ziya Gökalp', 'Güvercintepe', 'Altınşehir'],
+    roads: ['TEM Otoyolu (E-80)', 'Kuzey Marmara Otoyolu bağlantısı', 'Basın Ekspres Yolu', 'Süleyman Demirel Bulvarı', 'Olimpiyat Stadı Yolu'],
+    situations: [
+      'İkitelli OSB ve sanayi sitelerinde yükleme ve manevra sırasında kalan araçlar',
+      'TEM ve bağlantı arterlerinde arıza, hararet ve kaza durumları',
+      'Geniş toplu konut açık ve kapalı otoparklarında aküsü biten araçlar',
+      'Bahçeşehir ve Kayaşehir çevre yollarında lastik patlaması veya mekanik aksam sorunları',
+    ],
+    neighbors: ['bagcilar-cekici', 'kucukcekmece-cekici', 'bahcelievler-cekici', 'sefakoy-cekici'],
+    metaTitle: 'Başakşehir Çekici | 7/24 Nöbetçi Oto Kurtarma – NEON',
+    extraSections: [
+      {
+        title: "Başakşehir'de en yakın çekici",
+        paragraphs: [
+          "Başakşehir ve çevresinde yolda kaldığınızda Bakırköy merkezimizden en uygun kurtarıcı ekibimizi yönlendiriyoruz. İkitelli Organize Sanayi, Bahçeşehir veya Kayaşehir fark etmeksizin çekici hattımız 7/24 kesintisiz hizmet vermektedir.",
+          "Konumunuzu tarif etmek yerine WhatsApp üzerinden canlı konum göndererek ekibimizin en kısa güzergahtan yanınıza ulaşmasını sağlayabilirsiniz.",
+        ],
+      },
+      {
+        title: 'Başakşehir akü takviye & yol yardım',
+        paragraphs: [
+          "Aracınızın marşı basmıyor veya elektrik aksamında problem yaşıyorsanız Başakşehir genelinde yerinde akü takviyesi yapıyoruz. Profesyonel takviye cihazlarımız ile aracınıza zarar vermeden çalıştırma desteği veriyoruz.",
+          "Lastik patlaması veya yerinde giderilemeyen arızalarda aracınızı güvenle istediğiniz servise veya anlaşmalı tamirhanenize çekiyoruz.",
+        ],
+      },
+    ],
+    extraFaqs: [
+      {
+        question: "Başakşehir İkitelli OSB bölgesine çekici ne kadar sürede ulaşır?",
+        answer:
+          "Ekiplerimiz TEM ve Basın Ekspres hatlarını kullanarak anlık trafik yoğunluğuna bağlı olarak en hızlı sürede adresinize varır. Canlı konum paylaşımı süreci hızlandırır.",
+      },
+      {
+        question: "Başakşehir kapalı site otoparkından araç çekimi yapıyor musunuz?",
+        answer:
+          "Evet. Katlı ve kapalı otopark tavan yüksekliklerine ve dar manevra alanlarına uygun donanımlı kurtarıcı araçlarımızla güvenle hizmet veriyoruz.",
+      },
+    ],
   },
 ];
 
