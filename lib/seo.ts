@@ -135,6 +135,8 @@ export function generateAutomotiveBusinessSchema() {
         areaServed: [
           { '@type': 'City', name: SITE_CONFIG.location.city },
           { '@type': 'AdministrativeArea', name: SITE_CONFIG.location.district },
+          { '@type': 'AdministrativeArea', name: 'Kocaeli' },
+          { '@type': 'AdministrativeArea', name: 'Tekirdağ' },
         ],
         contactPoint: [SITE_CONFIG.phoneRaw, SITE_CONFIG.phone2Raw].map((telephone) => ({
           '@type': 'ContactPoint',
@@ -211,7 +213,10 @@ export function generateRegionSchema(region: RegionItem, faqs: RegionFaq[]) {
         provider: { '@id': `${SITE_CONFIG.domain}/#business` },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name: `${region.name}, ${SITE_CONFIG.location.city}`,
+          name:
+            region.name === (region.province ?? SITE_CONFIG.location.city)
+              ? region.name
+              : `${region.name}, ${region.province ?? SITE_CONFIG.location.city}`,
         },
         url: pageUrl,
       },

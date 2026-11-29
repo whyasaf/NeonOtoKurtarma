@@ -15,13 +15,49 @@ export interface Review {
 // Kurtarıcı". Update when the listing changes.
 export const GOOGLE_REVIEWS = {
   rating: 5.0,
-  count: 3,
+  count: 10,
   url: 'https://www.google.com/maps?cid=13357453080096310059',
 } as const;
 
 // Only real Google Maps reviews belong here. Never add reviews that did not
 // come from a customer on the listing.
 export const REVIEWS: Review[] = [
+  {
+    id: 2,
+    name: "Fırat Ö.",
+    rating: 5,
+    date: "Kasım 2026",
+    comment: "Bakırköy çevresinde çekici arayanlara kesinlikle tavsiye ederim.",
+    fullComment:
+      "Bakırköy çevresinde çekici arayanlara kesinlikle tavsiye ederim 7-8 dakika içinde yanımıza geldi güler yüzlü işini severek yapan bir esnaf",
+  },
+  {
+    id: 3,
+    name: "Zera Ą.",
+    rating: 5,
+    date: "Kasım 2026",
+    comment: "Bakırköyde yolda kaldım, arkadaş çok hızlı şekilde yanımıza geldi.",
+    fullComment:
+      "bakırköyde yolda kaldım arkadaş çok hızlı şekilde yanımıza geldi bu çevrede çekici ihtiyacı olanlara tavsiye ederim",
+  },
+  {
+    id: 4,
+    name: "Mehmet A.",
+    rating: 5,
+    date: "Ekim 2026",
+    comment: "Bakırköy Ömür Plaza önünde kaldım, hem tecrübeli hem dürüst esnaf.",
+    fullComment:
+      "Bakırköy ömür plaza önünde kaldım arkadaş sağolsun yardımcı oldu hem tecrübeli hemde dürüst esnaf çok teşekkür ederim. Bakırköy civarında çekici, oto kurtarıcı ihtiyacı olana kesinlikle tavsiye ederim",
+  },
+  {
+    id: 5,
+    name: "Mine S.",
+    rating: 5,
+    date: "Ekim 2026",
+    comment: "Aracım yolda kaldı, çok hızlı geldi ve fiyat konusunda da yardımcı oldu.",
+    fullComment:
+      "Bakırköy’de aracım yolda kaldı ve oto kurtarıcı ihtiyacım oldu kendisini aradım çok hızlı geldi ve fiyat konusunda da yardımcı oldu işini düzgün yapan güvenilir bir çekici Bakırköy ve çevresinde yolda kalırsanız kesinlikle tavsiye ediyorum",
+  },
   {
     id: 1,
     name: 'Uğur B.',

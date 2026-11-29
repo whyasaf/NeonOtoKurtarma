@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Playfair_Display } from 'next/font/google';
 import { SITE_CONFIG } from '@/data/site';
-import { REGIONS } from '@/data/regions';
+import { REGIONS, type RegionItem } from '@/data/regions';
 import { constructMetadata } from '@/lib/seo';
 import { Container } from '@/components/ui/Container';
 import { TrackedPhoneLink } from '@/components/ui/TrackedPhoneLink';
@@ -13,10 +13,17 @@ const playfair = Playfair_Display({
   display: 'swap',
 });
 
+const GROUPS: { key: string; title: string; match: (region: RegionItem) => boolean }[] = [
+  { key: 'avrupa', title: 'İstanbul Avrupa Yakası', match: (r) => r.side === 'avrupa' },
+  { key: 'anadolu', title: 'İstanbul Anadolu Yakası', match: (r) => r.side === 'anadolu' },
+  { key: 'kocaeli', title: 'Kocaeli', match: (r) => r.province === 'Kocaeli' },
+  { key: 'tekirdag', title: 'Tekirdağ', match: (r) => r.province === 'Tekirdağ' },
+];
+
 export const metadata = constructMetadata({
   title: 'Hizmet Bölgeleri | İstanbul Çekici & Oto Kurtarma | NEON',
   description:
-    'NEON Oto Kurtarma hizmet bölgeleri: Bakırköy, Ataköy, Florya, Zeytinburnu, Bahçelievler, Fatih, Küçükçekmece, Başakşehir ve çevresi. 7/24 oto çekici ve yol yardım.',
+    'NEON Oto Kurtarma hizmet bölgeleri: Bakırköy merkezli, İstanbul\'un tüm ilçeleri ile Kocaeli ve Tekirdağ\'da 7/24 oto çekici ve yol yardım.',
   path: '/hizmet-bolgeleri',
 });
 
@@ -33,7 +40,7 @@ export default function HizmetBolgeleriPage() {
               </span>
             </h1>
             <p className="text-lg md:text-xl text-[#555555] leading-relaxed max-w-2xl font-normal pt-2">
-              Bakırköy merkezli olarak İstanbul Avrupa Yakası&apos;nda 7/24 oto çekici ve oto kurtarma hizmeti veriyoruz. Aşağıdaki bölgeler için ayrıntılı sayfalarımıza göz atın.
+              Bakırköy merkezli olarak İstanbul&apos;un iki yakasında, ayrıca Kocaeli ve Tekirdağ&apos;da 7/24 oto çekici ve oto kurtarma hizmeti veriyoruz. Bulunduğunuz bölgenin sayfasına göz atın.
             </p>
             <TrackedPhoneLink
               location="bolgeler_hero"
@@ -45,27 +52,31 @@ export default function HizmetBolgeleriPage() {
         </Container>
       </section>
 
-      <section className="py-14 md:py-20">
-        <Container size="wide">
-          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {REGIONS.map((region) => (
-              <li key={region.slug}>
-                <Link
-                  href={`/${region.slug}`}
-                  className="block h-full border border-[#E5E5E5] p-6 hover:border-black transition-colors"
-                >
-                  <h2 className="text-xl font-extrabold tracking-tight text-black">{region.name} çekici</h2>
-                  <p className="text-sm text-[#666666] pt-2">
-                    {region.areas.slice(0, 4).join(', ')}
-                    {region.areas.length > 4 ? ' ve çevresi' : ''}
-                  </p>
-                  <span className="inline-block pt-4 text-sm font-bold text-[#00BF63]">Sayfayı aç &rarr;</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
+      {GROUPS.map((group) => (
+        <section key={group.key} className="py-10 md:py-16 border-b border-[#E5E5E5] last:border-b-0">
+          <Container size="wide">
+            <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight text-black mb-6 md:mb-8">
+              {group.title}
+            </h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+              {REGIONS.filter(group.match).map((region) => (
+                <li key={region.slug}>
+                  <Link
+                    href={`/${region.slug}`}
+                    className="block h-full border border-[#E5E5E5] p-5 md:p-6 hover:border-black transition-colors"
+                  >
+                    <h3 className="text-lg md:text-xl font-extrabold tracking-tight text-black">{region.name} çekici</h3>
+                    <p className="text-sm text-[#666666] pt-2">
+                      {region.areas.slice(0, 4).join(', ')}
+                      {region.areas.length > 4 ? ' ve çevresi' : ''}
+                    </p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      ))}
     </main>
   );
 }

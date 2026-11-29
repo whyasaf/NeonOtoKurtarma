@@ -91,7 +91,7 @@ export const HOME_FAQ_ITEMS: FaqItem[] = [
     id: 'home-faq-4',
     question: 'Hangi bölgelere hizmet veriyorsunuz?',
     answer:
-      'Bakırköy merkezli olarak İstanbul Avrupa Yakası başta olmak üzere tüm İstanbul\'a hizmet veriyoruz. Bakırköy, Ataköy, Florya, Zeytinburnu, Bahçelievler, Fatih ve çevre ilçeler için bölge sayfalarımıza bakabilirsiniz.',
+      'Bakırköy merkezli olarak İstanbul\'un tüm ilçelerine, ayrıca Kocaeli (Gebze dahil) ve Tekirdağ\'a hizmet veriyoruz. Bulunduğunuz bölgenin sayfasına Hizmet Bölgeleri sayfamızdan ulaşabilirsiniz.',
   },
   {
     id: 'home-faq-5',

@@ -60,7 +60,7 @@ export default async function RegionPage({ params }: RegionPageProps) {
     },
     {
       question: `${region.name} için 7/24 hizmet var mı?`,
-      answer: `Evet. ${region.name} dahil İstanbul genelinde gece ve hafta sonu dahil 7/24 oto kurtarma ve yol yardım hizmeti veriyoruz. ${baseLine}`,
+      answer: `Evet. ${region.name} için gece ve hafta sonu dahil 7/24 oto kurtarma ve yol yardım hizmeti veriyoruz. ${baseLine}`,
     },
     {
       question: `${locative(region.name)} hangi hizmetleri alabilirim?`,
@@ -135,7 +135,11 @@ export default async function RegionPage({ params }: RegionPageProps) {
       {region.extraSections && (
         <section className="py-10 md:py-20 border-b border-[#E5E5E5]">
           <Container size="wide">
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">
+            <div
+              className={`grid grid-cols-1 gap-8 lg:gap-12 ${
+                region.extraSections.length === 2 ? 'lg:grid-cols-2' : 'lg:grid-cols-3'
+              }`}
+            >
               {region.extraSections.map((block) => (
                 <div key={block.title} className="space-y-3">
                   <h2 className="text-xl md:text-2xl font-extrabold tracking-tight text-black">
