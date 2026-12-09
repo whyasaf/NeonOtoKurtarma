@@ -60,6 +60,10 @@ export function constructMetadata({
           google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
         }
       : undefined,
+    other: {
+      // Google Business Profile website verification (public token, not a secret).
+      'business-profile-verification': 'FM_DbcAaf-qQmy2MmWu-MpgkOtE6uFt_EkH2HO8FJlk',
+    },
     openGraph: {
       title,
       description,
