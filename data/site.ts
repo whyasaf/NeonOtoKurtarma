@@ -3,7 +3,15 @@ const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://neonotokurtarma.c
 
 export const SITE_CONFIG = {
   brandName: 'NEON OTO KURTARMA',
-  alternateNames: ['Neon Oto Kurtarma', 'Neon Çekici', 'Neon Oto Çekici', 'Neon Yol Yardım'],
+  // Includes the name used on the Google Maps listing so both are read as one business.
+  alternateNames: [
+    'Neon Oto Kurtarma',
+    'Bakırköy Çekici Neon Oto Kurtarıcı',
+    'Neon Oto Kurtarıcı',
+    'Neon Çekici',
+    'Neon Oto Çekici',
+    'Neon Yol Yardım',
+  ],
   logoPath: '/images/neonlogonavbar.png',
   domain: SITE_URL,
   canonicalUrl: SITE_URL,

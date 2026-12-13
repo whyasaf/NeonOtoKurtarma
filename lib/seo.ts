@@ -127,6 +127,7 @@ export function generateAutomotiveBusinessSchema() {
           SITE_CONFIG.socialLinks.instagram,
           SITE_CONFIG.socialLinks.tiktok,
           SITE_CONFIG.socialLinks.youtube,
+          SITE_CONFIG.location.googleMapsUrl,
         ],
         address: {
           '@type': 'PostalAddress',

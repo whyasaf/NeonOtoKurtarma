@@ -15,7 +15,7 @@ export interface Review {
 // Kurtarıcı". Update when the listing changes.
 export const GOOGLE_REVIEWS = {
   rating: 5.0,
-  count: 10,
+  count: 13,
   url: 'https://www.google.com/maps?cid=13357453080096310059',
 } as const;
 
