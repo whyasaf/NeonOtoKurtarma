@@ -1,15 +1,15 @@
+import Link from 'next/link';
 import { SERVICES_DATA } from '@/data/services';
 import { Container } from '@/components/ui/Container';
 import { Section } from '@/components/ui/Section';
 import { Heading } from '@/components/ui/Typography';
 import { TextLink } from '@/components/ui/TextLink';
-import { Divider } from '@/components/ui/Divider';
 
 export function ServicesSection() {
   return (
-    <Section padding="lg">
-      <Container size="default">
-        <div className="flex flex-col md:flex-row justify-between items-center md:items-end text-center md:text-left gap-4 mb-10 md:mb-16">
+    <Section padding="md">
+      <Container size="wide">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 mb-8 md:mb-12">
           <Heading level="h2" className="max-w-xl text-3xl md:text-4xl">
             Hizmet Alanlarımız
           </Heading>
@@ -18,34 +18,30 @@ export function ServicesSection() {
           </TextLink>
         </div>
 
-        {/* High-Contrast Typographic Editorial List */}
-        <div className="border-t border-gray-200">
+        {/* Compact two-column grid: ten services stay scannable on one screen */}
+        <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4">
           {SERVICES_DATA.map((service) => (
-            <div key={service.id}>
-              <div className="py-8 md:py-10 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 items-center md:items-baseline text-center md:text-left">
-                <div className="md:col-span-1 text-xs font-bold tracking-widest text-[#00BF63]">
-                  {service.number}
-                </div>
-                <div className="md:col-span-5 text-xl md:text-3xl font-extrabold tracking-tight text-black">
-                  {service.title}
-                </div>
-                <div className="md:col-span-4 text-gray-600 text-sm md:text-base leading-relaxed">
-                  {service.description}
-                </div>
-                <div className="md:col-span-2 text-center md:text-right pt-2 md:pt-0">
-                  <TextLink
-                    href={`/hizmetler/${service.slug}`}
-                    variant="subtle"
-                    className="text-xs font-semibold uppercase tracking-wider hover:text-[#00BF63] transition-colors"
-                  >
-                    İncele &rarr;
-                  </TextLink>
-                </div>
-              </div>
-              <Divider margin="none" />
-            </div>
+            <li key={service.id}>
+              <Link
+                href={`/hizmetler/${service.slug}`}
+                className="group flex h-full items-start gap-4 border border-[#E5E5E5] p-5 md:p-6 hover:border-black transition-colors"
+              >
+                <span className="text-sm font-extrabold text-[#00BF63] pt-0.5 tabular-nums">{service.number}</span>
+                <span className="flex-1 min-w-0">
+                  <span className="block text-base md:text-lg font-extrabold tracking-tight text-black">
+                    {service.title}
+                  </span>
+                  <span className="block text-sm text-[#555555] leading-relaxed pt-1">
+                    {service.shortDescription}
+                  </span>
+                </span>
+                <span className="text-[#00BF63] font-bold group-hover:translate-x-1 transition-transform" aria-hidden="true">
+                  &rarr;
+                </span>
+              </Link>
+            </li>
           ))}
-        </div>
+        </ul>
       </Container>
     </Section>
   );

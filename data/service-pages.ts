@@ -75,147 +75,6 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
-    slug: 'aku-takviye',
-    name: 'Akü takviye',
-    h1: 'Akü takviye: aracınızı bulunduğunuz yerde çalıştırın.',
-    metaTitle: 'Akü Takviye 7/24 | Yerinde Akü Takviyesi – NEON',
-    metaDescription:
-      'Aküsü biten aracınız için bulunduğunuz noktada 7/24 akü takviye. Bakırköy merkezli, tüm İstanbul. Telefon: 0545 154 19 10.',
-    summary: 'Aküsü biten araç için bulunduğunuz noktada takviye ve çalıştırma desteği.',
-    intro:
-      'Aracınız marş basmıyor, farlar zayıf yanıyor ya da kontak açınca hiçbir şey olmuyorsa akü bitmiş olabilir. Bulunduğunuz noktaya gelip akü takviyesiyle aracınızı çalıştırmanıza yardımcı oluyoruz.',
-    sections: [
-      {
-        title: 'Akü bitti mi, nasıl anlarsınız?',
-        paragraphs: [
-          'Kontak açıldığında göstergeler çok zayıf yanıyor ya da hiç yanmıyorsa, marş tık tık sesi yapıp motoru döndürmüyorsa ve kısa süre önce farlar ya da iç ışık açık kaldıysa büyük ihtimalle akü bitmiştir.',
-        ],
-      },
-      {
-        title: 'Takviye sonrası ne yapmalı?',
-        paragraphs: [
-          'Takviye aracı çalıştırır ama akünün kendisini yenilemez. Araç çalıştıktan sonra bir süre sürmeniz aküyü bir miktar doldurur. Aracınız tekrar çalışmaz hale geliyorsa aküyü bir servise kontrol ettirmenizi öneririz.',
-          'Akü takviyesi ile aracın çalışmaması durumunda aracı servise ya da istediğiniz adrese çekici ile taşıyabiliriz.',
-        ],
-      },
-    ],
-    steps: DEFAULT_STEPS,
-    faqs: [
-      {
-        question: 'Akü takviyesi için aracı çekmeniz gerekir mi?',
-        answer:
-          'Hayır. Akü takviyesi yerinde yapılır. Araç çalışmazsa taşıma seçeneğini birlikte değerlendiririz.',
-      },
-      {
-        question: 'Akü takviyesi her araçta yapılabilir mi?',
-        answer:
-          'Çoğu araçta yapılabilir. Aracınızın marka ve modelini söylerseniz durumu telefonda netleştiririz.',
-      },
-      {
-        question: 'Akü takviye hizmeti 7/24 mi?',
-        answer: 'Evet. Gece ve hafta sonu dahil 7/24 arayabilirsiniz.',
-      },
-    ],
-  },
-  {
-    slug: 'lastik-degisimi',
-    name: 'Lastik değişimi',
-    h1: 'Lastik değişimi: yolda patlayan lastiğe yerinde müdahale.',
-    metaTitle: 'Yolda Lastik Değişimi 7/24 | Yol Yardım – NEON',
-    metaDescription:
-      'Patlayan ya da hasar gören lastik için bulunduğunuz noktada 7/24 lastik değişimi ve yol yardım. Bakırköy merkezli, tüm İstanbul.',
-    summary: 'Patlayan veya hasar gören lastikler için bulunduğunuz yerde lastik değişim desteği.',
-    intro:
-      'Lastiğiniz patladıysa ya da yolda hasar gördüyse bulunduğunuz noktaya gelip lastik değişimi desteği sağlıyoruz. Amaç, yolda geçirdiğiniz süreyi azaltıp güvenle yola devam etmenizi sağlamak.',
-    sections: [
-      {
-        title: 'Lastik patladığında ne yapmalısınız?',
-        paragraphs: [
-          'Aracı güvenli bir noktaya çekip dörtlüleri yakın, mümkünse yoldan uzaklaşın. Yoğun yol ya da otoyolda lastik değiştirmeye çalışmak tehlikelidir. Bize konumunuzu iletin, durumu birlikte değerlendirelim.',
-        ],
-      },
-      {
-        title: 'Hangi lastik ile devam edilir?',
-        paragraphs: [
-          'Değişim için aracınızda çalışır durumda yedek lastik ya da stepne bulunması gerekir. Yedeğiniz yoksa ya da lastik değişimi mümkün değilse aracı bir lastikçiye ya da servise çekici ile taşıyabiliriz.',
-        ],
-      },
-    ],
-    steps: DEFAULT_STEPS,
-    faqs: [
-      {
-        question: 'Yedek lastiğim yoksa ne olur?',
-        answer:
-          'Yedek lastik yoksa aracı bir lastikçiye ya da servise taşımayı öneririz; bunu telefonda birlikte netleştiririz.',
-      },
-      {
-        question: 'Lastik değişimi her yerde yapılır mı?',
-        answer:
-          'Güvenli bir noktadaysanız yerinde yapılır. Otoyol gibi tehlikeli yerlerde önce aracın güvenli bir noktaya alınması gerekir.',
-      },
-      {
-        question: 'Lastik değişimi 7/24 yapılıyor mu?',
-        answer: 'Evet. 7/24 aranabilir.',
-      },
-    ],
-  },
-  {
-    slug: 'vip-transfer',
-    name: 'VIP araç transferi',
-    h1: 'Lüks ve premium araç transferi.',
-    metaTitle: 'Lüks & Premium Araç Transferi | VIP Araç Taşıma – NEON',
-    metaDescription:
-      'Lüks, premium ve değerli araçlar için özenli VIP araç transferi; şehir içi ve şehirler arası araç taşıma. Bakırköy merkezli. Bilgi: 0545 154 19 10.',
-    summary: 'Değerli ve lüks araçların şehir içi ve şehirler arası özel taşıma hizmeti.',
-    intro:
-      'Lüks, premium ve değerli araçları şehir içinde ve şehirler arasında özenle taşıyoruz. Premium araç transferinde aracın değerine ve taşıma koşullarına uygun ekipman ve titiz bir operasyonla güvenli nakil sağlıyoruz.',
-    sections: [
-      {
-        title: 'Hangi durumlarda VIP transfer tercih edilir?',
-        paragraphs: [
-          'Aracınızı satın aldığınız şehirden evinize, bir servise ya da fuara götürmek istiyorsanız; yüksek değerli, koleksiyon ya da lüks bir aracı sürmeden taşımak istiyorsanız VIP transfer uygundur.',
-        ],
-      },
-      {
-        title: 'Taşıma öncesi bize ne söylemelisiniz?',
-        paragraphs: [
-          'Aracın marka ve modeli, alınacak ve teslim edilecek adres, tarih ve aracın taşınmasına dair özel istekleriniz yeterli. Fiyat; mesafe, aracın durumu ve taşıma koşullarına göre netleştirilir, bunun için bizi arayabilirsiniz. Aracınızın dış etkenlerden tamamen korunmasını istiyorsanız kapalı kasa araç taşıma seçeneğimiz de var.',
-        ],
-      },
-    ],
-    steps: [
-      {
-        title: 'Bilgileri iletin',
-        description: 'Araç bilgisi, alış ve teslim adresi ve tarihi bize söyleyin.',
-      },
-      {
-        title: 'Plan ve fiyat netleşir',
-        description: 'Taşıma koşullarına göre plan ve fiyat bilgisini paylaşırız.',
-      },
-      {
-        title: 'Güvenli taşıma',
-        description: 'Aracınız uygun ekipmanla belirlenen adrese taşınır.',
-      },
-    ],
-    faqs: [
-      {
-        question: 'Şehirler arası araç taşıma yapıyor musunuz?',
-        answer:
-          'Evet. VIP transfer kapsamında araçları şehirler arası da taşıyoruz.',
-      },
-      {
-        question: 'Fiyat nasıl belirlenir?',
-        answer:
-          'Mesafe, aracın durumu ve taşıma koşullarına göre belirlenir. Bilgi için bizi arayabilirsiniz.',
-      },
-      {
-        question: 'Önceden randevu gerekir mi?',
-        answer:
-          'Planlı taşımalar için önceden haber vermeniz en iyisidir. Acil durumlar için de bizi arayabilirsiniz.',
-      },
-    ],
-  },
-  {
     slug: 'kayar-kasa-ahtapot-cekici',
     name: 'Kayar kasa, ahtapot ve aparatlı çekici',
     h1: 'Kayar kasa, ahtapot ve aparatlı çekici hizmeti.',
@@ -358,49 +217,6 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
-    slug: "sehirler-arasi-arac-tasima",
-    name: "Şehirler arası araç taşıma",
-    h1: "İstanbul şehirler arası araç taşıma.",
-    metaTitle: "İstanbul Şehirler Arası Araç Taşıma | Oto Transfer – NEON",
-    metaDescription:
-      "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a çekici ile şehirler arası araç taşıma. Planlı ve acil taşıma için arayın: 0545 154 19 10.",
-    summary: "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a araç taşıma.",
-    intro:
-      "Aracınızı İstanbul'dan başka bir şehre ya da başka bir şehirden İstanbul'a taşımamız gerekiyorsa şehirler arası araç taşıma hizmeti veriyoruz. Arızalı, kazalı ya da sürülmesini istemediğiniz araçları çekici ile güvenle teslim ediyoruz.",
-    sections: [
-      {
-        title: "Hangi durumlarda şehirler arası taşıma?",
-        paragraphs: [
-          "Başka bir şehirden aldığınız aracı getirmek, şehir dışında arızalanan aracı İstanbul'daki servisinize taşımak, taşınma sırasında aracınızı göndermek ya da aracı sürmeden teslim etmek istediğinizde şehirler arası araç taşıma uygundur.",
-        ],
-      },
-      {
-        title: "Fiyat ve planlama",
-        paragraphs: [
-          "Fiyat; mesafe, aracın durumu ve taşıma tarihine göre netleşir. Alış ve teslim adresini, aracın marka ve modelini ve istediğiniz tarihi iletmeniz yeterli. Değerli ve lüks araçlar için VIP araç transferi sayfamıza da göz atabilirsiniz.",
-        ],
-      },
-    ],
-    steps: DEFAULT_STEPS,
-    faqs: [
-      {
-        question: "Hangi şehirlere araç taşıyorsunuz?",
-        answer:
-          "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a taşıma yapıyoruz. Gideceğiniz şehri söyleyin, planlamayı ve fiyatı birlikte netleştirelim.",
-      },
-      {
-        question: "Arızalı ya da kazalı araç taşınabilir mi?",
-        answer:
-          "Evet. Aracın durumunu belirtirseniz uygun çekiciyle taşırız.",
-      },
-      {
-        question: "Önceden randevu gerekir mi?",
-        answer:
-          "Planlı taşımalarda önceden haber vermeniz en iyisidir. Acil durumlar için de bizi arayabilirsiniz.",
-      },
-    ],
-  },
-  {
     slug: "kapali-otopark-cekici",
     name: "Kapalı otopark çekici",
     h1: "Kapalı otopark çekici: otoparkta kalan araca müdahale.",
@@ -445,6 +261,147 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
+    slug: 'aku-takviye',
+    name: 'Akü takviye',
+    h1: 'Akü takviye: aracınızı bulunduğunuz yerde çalıştırın.',
+    metaTitle: 'Akü Takviye 7/24 | Yerinde Akü Takviyesi – NEON',
+    metaDescription:
+      'Aküsü biten aracınız için bulunduğunuz noktada 7/24 akü takviye. Bakırköy merkezli, tüm İstanbul. Telefon: 0545 154 19 10.',
+    summary: 'Aküsü biten araç için bulunduğunuz noktada takviye ve çalıştırma desteği.',
+    intro:
+      'Aracınız marş basmıyor, farlar zayıf yanıyor ya da kontak açınca hiçbir şey olmuyorsa akü bitmiş olabilir. Bulunduğunuz noktaya gelip akü takviyesiyle aracınızı çalıştırmanıza yardımcı oluyoruz.',
+    sections: [
+      {
+        title: 'Akü bitti mi, nasıl anlarsınız?',
+        paragraphs: [
+          'Kontak açıldığında göstergeler çok zayıf yanıyor ya da hiç yanmıyorsa, marş tık tık sesi yapıp motoru döndürmüyorsa ve kısa süre önce farlar ya da iç ışık açık kaldıysa büyük ihtimalle akü bitmiştir.',
+        ],
+      },
+      {
+        title: 'Takviye sonrası ne yapmalı?',
+        paragraphs: [
+          'Takviye aracı çalıştırır ama akünün kendisini yenilemez. Araç çalıştıktan sonra bir süre sürmeniz aküyü bir miktar doldurur. Aracınız tekrar çalışmaz hale geliyorsa aküyü bir servise kontrol ettirmenizi öneririz.',
+          'Akü takviyesi ile aracın çalışmaması durumunda aracı servise ya da istediğiniz adrese çekici ile taşıyabiliriz.',
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: 'Akü takviyesi için aracı çekmeniz gerekir mi?',
+        answer:
+          'Hayır. Akü takviyesi yerinde yapılır. Araç çalışmazsa taşıma seçeneğini birlikte değerlendiririz.',
+      },
+      {
+        question: 'Akü takviyesi her araçta yapılabilir mi?',
+        answer:
+          'Çoğu araçta yapılabilir. Aracınızın marka ve modelini söylerseniz durumu telefonda netleştiririz.',
+      },
+      {
+        question: 'Akü takviye hizmeti 7/24 mi?',
+        answer: 'Evet. Gece ve hafta sonu dahil 7/24 arayabilirsiniz.',
+      },
+    ],
+  },
+  {
+    slug: 'lastik-degisimi',
+    name: 'Lastik değişimi',
+    h1: 'Lastik değişimi: yolda patlayan lastiğe yerinde müdahale.',
+    metaTitle: 'Yolda Lastik Değişimi 7/24 | Yol Yardım – NEON',
+    metaDescription:
+      'Patlayan ya da hasar gören lastik için bulunduğunuz noktada 7/24 lastik değişimi ve yol yardım. Bakırköy merkezli, tüm İstanbul.',
+    summary: 'Patlayan veya hasar gören lastikler için bulunduğunuz yerde lastik değişim desteği.',
+    intro:
+      'Lastiğiniz patladıysa ya da yolda hasar gördüyse bulunduğunuz noktaya gelip lastik değişimi desteği sağlıyoruz. Amaç, yolda geçirdiğiniz süreyi azaltıp güvenle yola devam etmenizi sağlamak.',
+    sections: [
+      {
+        title: 'Lastik patladığında ne yapmalısınız?',
+        paragraphs: [
+          'Aracı güvenli bir noktaya çekip dörtlüleri yakın, mümkünse yoldan uzaklaşın. Yoğun yol ya da otoyolda lastik değiştirmeye çalışmak tehlikelidir. Bize konumunuzu iletin, durumu birlikte değerlendirelim.',
+        ],
+      },
+      {
+        title: 'Hangi lastik ile devam edilir?',
+        paragraphs: [
+          'Değişim için aracınızda çalışır durumda yedek lastik ya da stepne bulunması gerekir. Yedeğiniz yoksa ya da lastik değişimi mümkün değilse aracı bir lastikçiye ya da servise çekici ile taşıyabiliriz.',
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: 'Yedek lastiğim yoksa ne olur?',
+        answer:
+          'Yedek lastik yoksa aracı bir lastikçiye ya da servise taşımayı öneririz; bunu telefonda birlikte netleştiririz.',
+      },
+      {
+        question: 'Lastik değişimi her yerde yapılır mı?',
+        answer:
+          'Güvenli bir noktadaysanız yerinde yapılır. Otoyol gibi tehlikeli yerlerde önce aracın güvenli bir noktaya alınması gerekir.',
+      },
+      {
+        question: 'Lastik değişimi 7/24 yapılıyor mu?',
+        answer: 'Evet. 7/24 aranabilir.',
+      },
+    ],
+  },
+  {
+    slug: 'vip-transfer',
+    name: 'VIP araç transferi',
+    h1: 'Lüks ve premium araç transferi.',
+    metaTitle: 'Lüks & Premium Araç Transferi | VIP Araç Taşıma – NEON',
+    metaDescription:
+      'Lüks, premium ve değerli araçlar için özenli VIP araç transferi; şehir içi ve şehirler arası araç taşıma. Bakırköy merkezli. Bilgi: 0545 154 19 10.',
+    summary: 'Değerli ve lüks araçların şehir içi ve şehirler arası özel taşıma hizmeti.',
+    intro:
+      'Lüks, premium ve değerli araçları şehir içinde ve şehirler arasında özenle taşıyoruz. Premium araç transferinde aracın değerine ve taşıma koşullarına uygun ekipman ve titiz bir operasyonla güvenli nakil sağlıyoruz.',
+    sections: [
+      {
+        title: 'Hangi durumlarda VIP transfer tercih edilir?',
+        paragraphs: [
+          'Aracınızı satın aldığınız şehirden evinize, bir servise ya da fuara götürmek istiyorsanız; yüksek değerli, koleksiyon ya da lüks bir aracı sürmeden taşımak istiyorsanız VIP transfer uygundur.',
+        ],
+      },
+      {
+        title: 'Taşıma öncesi bize ne söylemelisiniz?',
+        paragraphs: [
+          'Aracın marka ve modeli, alınacak ve teslim edilecek adres, tarih ve aracın taşınmasına dair özel istekleriniz yeterli. Fiyat; mesafe, aracın durumu ve taşıma koşullarına göre netleştirilir, bunun için bizi arayabilirsiniz. Aracınızın dış etkenlerden tamamen korunmasını istiyorsanız kapalı kasa araç taşıma seçeneğimiz de var.',
+        ],
+      },
+    ],
+    steps: [
+      {
+        title: 'Bilgileri iletin',
+        description: 'Araç bilgisi, alış ve teslim adresi ve tarihi bize söyleyin.',
+      },
+      {
+        title: 'Plan ve fiyat netleşir',
+        description: 'Taşıma koşullarına göre plan ve fiyat bilgisini paylaşırız.',
+      },
+      {
+        title: 'Güvenli taşıma',
+        description: 'Aracınız uygun ekipmanla belirlenen adrese taşınır.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Şehirler arası araç taşıma yapıyor musunuz?',
+        answer:
+          'Evet. VIP transfer kapsamında araçları şehirler arası da taşıyoruz.',
+      },
+      {
+        question: 'Fiyat nasıl belirlenir?',
+        answer:
+          'Mesafe, aracın durumu ve taşıma koşullarına göre belirlenir. Bilgi için bizi arayabilirsiniz.',
+      },
+      {
+        question: 'Önceden randevu gerekir mi?',
+        answer:
+          'Planlı taşımalar için önceden haber vermeniz en iyisidir. Acil durumlar için de bizi arayabilirsiniz.',
+      },
+    ],
+  },
+  {
     slug: "kapali-kasa-arac-tasima",
     name: "Kapalı kasa araç taşıma",
     h1: "Kapalı kasa araç taşıma: lüks araçlar için korumalı transfer.",
@@ -484,6 +441,49 @@ export const SERVICE_PAGES: ServicePage[] = [
         question: "Önceden randevu gerekir mi?",
         answer:
           "Kapalı kasa taşımada önceden haber vermeniz en iyisidir. Acil durumlar için de arayabilirsiniz.",
+      },
+    ],
+  },
+  {
+    slug: "sehirler-arasi-arac-tasima",
+    name: "Şehirler arası araç taşıma",
+    h1: "İstanbul şehirler arası araç taşıma.",
+    metaTitle: "İstanbul Şehirler Arası Araç Taşıma | Oto Transfer – NEON",
+    metaDescription:
+      "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a çekici ile şehirler arası araç taşıma. Planlı ve acil taşıma için arayın: 0545 154 19 10.",
+    summary: "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a araç taşıma.",
+    intro:
+      "Aracınızı İstanbul'dan başka bir şehre ya da başka bir şehirden İstanbul'a taşımamız gerekiyorsa şehirler arası araç taşıma hizmeti veriyoruz. Arızalı, kazalı ya da sürülmesini istemediğiniz araçları çekici ile güvenle teslim ediyoruz.",
+    sections: [
+      {
+        title: "Hangi durumlarda şehirler arası taşıma?",
+        paragraphs: [
+          "Başka bir şehirden aldığınız aracı getirmek, şehir dışında arızalanan aracı İstanbul'daki servisinize taşımak, taşınma sırasında aracınızı göndermek ya da aracı sürmeden teslim etmek istediğinizde şehirler arası araç taşıma uygundur.",
+        ],
+      },
+      {
+        title: "Fiyat ve planlama",
+        paragraphs: [
+          "Fiyat; mesafe, aracın durumu ve taşıma tarihine göre netleşir. Alış ve teslim adresini, aracın marka ve modelini ve istediğiniz tarihi iletmeniz yeterli. Değerli ve lüks araçlar için VIP araç transferi sayfamıza da göz atabilirsiniz.",
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: "Hangi şehirlere araç taşıyorsunuz?",
+        answer:
+          "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a taşıma yapıyoruz. Gideceğiniz şehri söyleyin, planlamayı ve fiyatı birlikte netleştirelim.",
+      },
+      {
+        question: "Arızalı ya da kazalı araç taşınabilir mi?",
+        answer:
+          "Evet. Aracın durumunu belirtirseniz uygun çekiciyle taşırız.",
+      },
+      {
+        question: "Önceden randevu gerekir mi?",
+        answer:
+          "Planlı taşımalarda önceden haber vermeniz en iyisidir. Acil durumlar için de bizi arayabilirsiniz.",
       },
     ],
   },

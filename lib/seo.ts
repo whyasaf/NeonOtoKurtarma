@@ -218,10 +218,15 @@ export function generateRegionSchema(region: RegionItem, faqs: RegionFaq[]) {
         provider: { '@id': `${SITE_CONFIG.domain}/#business` },
         areaServed: {
           '@type': 'AdministrativeArea',
-          name:
-            region.name === (region.province ?? SITE_CONFIG.location.city)
-              ? region.name
-              : `${region.name}, ${region.province ?? SITE_CONFIG.location.city}`,
+          name: [
+            region.name,
+            region.district !== region.name ? region.district : null,
+            region.name !== (region.province ?? SITE_CONFIG.location.city)
+              ? (region.province ?? SITE_CONFIG.location.city)
+              : null,
+          ]
+            .filter(Boolean)
+            .join(', '),
         },
         url: pageUrl,
       },

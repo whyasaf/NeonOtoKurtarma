@@ -8,7 +8,7 @@ import { WhatsappLocationButton } from '@/components/ui/WhatsappLocationButton';
 export function LocationContactSection() {
   return (
     <Section padding="lg">
-      <Container size="default">
+      <Container size="wide">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start text-center lg:text-left">
           {/* Typographic Focal Point */}
           <div className="lg:col-span-6 space-y-4 md:space-y-6">

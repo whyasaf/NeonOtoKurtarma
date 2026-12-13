@@ -20,6 +20,12 @@ const GROUPS: { key: string; title: string; match: (region: RegionItem) => boole
   { key: 'tekirdag', title: 'Tekirdağ', match: (r) => r.province === 'Tekirdağ' },
 ];
 
+// Our base and the province overview pages lead their group; the rest follow the alphabet.
+function byPriorityThenName(a: RegionItem, b: RegionItem) {
+  const rank = (r: RegionItem) => (r.slug === 'bakirkoy-cekici' || r.name === r.province ? 0 : 1);
+  return rank(a) - rank(b) || a.name.localeCompare(b.name, 'tr');
+}
+
 export const metadata = constructMetadata({
   title: 'İstanbul Çekici | Tüm İlçelerde 7/24 Oto Çekici – NEON',
   description:
@@ -59,20 +65,39 @@ export default function HizmetBolgeleriPage() {
               {group.title}
             </h2>
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-              {REGIONS.filter(group.match).map((region) => (
-                <li key={region.slug}>
-                  <Link
-                    href={`/${region.slug}`}
-                    className="block h-full border border-[#E5E5E5] p-5 md:p-6 hover:border-black transition-colors"
-                  >
-                    <h3 className="text-lg md:text-xl font-extrabold tracking-tight text-black">{region.name} çekici</h3>
-                    <p className="text-sm text-[#666666] pt-2">
-                      {region.areas.slice(0, 4).join(', ')}
-                      {region.areas.length > 4 ? ' ve çevresi' : ''}
-                    </p>
-                  </Link>
-                </li>
-              ))}
+              {REGIONS.filter((region) => group.match(region) && region.name === region.district)
+                .sort(byPriorityThenName)
+                .map((region) => {
+                const semts = REGIONS.filter((r) => r.district === region.name && r.name !== r.district);
+                return (
+                  <li key={region.slug} className="border border-[#E5E5E5] p-5 md:p-6 hover:border-black transition-colors">
+                    <h3 className="text-lg md:text-xl font-extrabold tracking-tight text-black">
+                      <Link href={`/${region.slug}`} className="hover:text-[#00BF63] transition-colors">
+                        {region.name} çekici
+                      </Link>
+                    </h3>
+                    {semts.length > 0 ? (
+                      <ul className="flex flex-wrap gap-1.5 pt-3">
+                        {semts.map((semt) => (
+                          <li key={semt.slug}>
+                            <Link
+                              href={`/${semt.slug}`}
+                              className="inline-block border border-[#E5E5E5] px-2 py-0.5 text-[13px] text-[#444444] hover:border-black hover:text-black transition-colors"
+                            >
+                              {semt.name}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      <p className="text-sm text-[#666666] pt-2">
+                        {region.areas.slice(0, 4).join(', ')}
+                        {region.areas.length > 4 ? ' ve çevresi' : ''}
+                      </p>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </Container>
         </section>

@@ -33,9 +33,16 @@ export async function generateMetadata({ params }: RegionPageProps): Promise<Met
   const region = getRegion(bolge);
   if (!region) return {};
 
+  // A semt page carries its district's name too, so "Maslak çekici" and
+  // "Sarıyer çekici" searches both find it.
+  const isSemt = region.name !== region.district;
   return constructMetadata({
-    title: region.metaTitle ?? `${region.name} Çekici & Oto Kurtarma 7/24 | NEON`,
-    description: `${region.name} nöbetçi çekici ve oto kurtarma 7/24: arıza, kaza, akü takviye, lastik değişimi. Çekici numarası: ${SITE_CONFIG.phone}.`,
+    title:
+      region.metaTitle ??
+      (isSemt
+        ? `${region.name} Çekici | ${region.district} 7/24 Oto Kurtarma – NEON`
+        : `${region.name} Çekici & Oto Kurtarma 7/24 | NEON`),
+    description: `${region.name}${isSemt ? ` (${region.district})` : ''} nöbetçi çekici ve oto kurtarma 7/24: arıza, kaza, akü takviye, lastik değişimi. Çekici numarası: ${SITE_CONFIG.phone}.`,
     path: `/${region.slug}`,
   });
 }
@@ -72,9 +79,22 @@ export default async function RegionPage({ params }: RegionPageProps) {
 
   faqs.push(...(region.extraFaqs ?? []));
 
+  // District <-> semt links: a district lists its semts, a semt links back to its district and siblings.
+  const parent =
+    region.name !== region.district
+      ? REGIONS.find((r) => r.name === region.district && r.district === r.name)
+      : undefined;
+  const familyName = parent ? parent.name : region.name;
+  const family = [
+    ...(parent ? [parent] : []),
+    ...REGIONS.filter((r) => r.district === familyName && r.name !== r.district && r.slug !== region.slug),
+  ];
+
   const neighbors = region.neighbors
     .map((slug) => getRegion(slug))
     .filter((r): r is NonNullable<typeof r> => Boolean(r));
+  const familySlugs = new Set(family.map((item) => item.slug));
+  const otherNeighbors = neighbors.filter((neighbor) => !familySlugs.has(neighbor.slug));
 
   const schema = generateRegionSchema(region, faqs);
 
@@ -251,15 +271,37 @@ export default async function RegionPage({ params }: RegionPageProps) {
         </Container>
       </section>
 
+      {family.length > 0 && (
+        <section className="py-10 md:py-14 border-b border-[#E5E5E5]">
+          <Container size="wide">
+            <p className="text-xs font-semibold tracking-widest text-[#666666] uppercase mb-4">
+              {parent ? `${familyName.toLocaleUpperCase('tr-TR')} VE SEMTLERİ` : `${familyName.toLocaleUpperCase('tr-TR')} SEMTLERİ`}
+            </p>
+            <ul className="flex flex-wrap gap-2 md:gap-3">
+              {family.map((item) => (
+                <li key={item.slug}>
+                  <Link
+                    href={`/${item.slug}`}
+                    className="inline-block text-xs md:text-sm font-bold border border-[#E5E5E5] px-3 md:px-4 py-2 hover:border-black transition-colors"
+                  >
+                    {item.name} çekici
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
+
       <section className="py-10 md:py-20">
         <Container size="wide">
           <p className="text-xs font-semibold tracking-widest text-[#666666] uppercase mb-4">YAKIN BÖLGELER</p>
-          <ul className="flex flex-wrap gap-3">
-            {neighbors.map((neighbor) => (
+          <ul className="flex flex-wrap gap-2 md:gap-3">
+            {otherNeighbors.map((neighbor) => (
               <li key={neighbor.slug}>
                 <Link
                   href={`/${neighbor.slug}`}
-                  className="inline-block text-sm font-bold border border-black px-4 py-2 hover:bg-black hover:text-white transition-colors"
+                  className="inline-block text-xs md:text-sm font-bold border border-[#E5E5E5] px-3 md:px-4 py-2 hover:border-black transition-colors"
                 >
                   {neighbor.name} çekici
                 </Link>

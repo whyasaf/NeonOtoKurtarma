@@ -95,12 +95,12 @@ export default function HizmetlerPage() {
       {/* Editorial Services List (5 Core Services) */}
       <section className="py-12 md:py-20">
         <Container size="wide">
-          <div className="space-y-16 md:space-y-24">
+          <div className="space-y-10 md:space-y-14">
             {SERVICES_DATA.map((service) => (
               <div
                 key={service.id}
                 id={service.slug}
-                className="border-b border-[#E5E5E5] pb-16 md:pb-24 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start scroll-mt-28"
+                className="border-b border-[#E5E5E5] pb-10 md:pb-14 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start scroll-mt-28"
               >
                 {/* Number & Title */}
                 <div className="lg:col-span-5 space-y-3">

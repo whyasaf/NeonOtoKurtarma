@@ -8,7 +8,7 @@ import { WhatsappLocationButton } from '@/components/ui/WhatsappLocationButton';
 export function QuickContactSection() {
   return (
     <Section padding="sm" className="hidden md:block">
-      <Container size="default">
+      <Container size="wide">
         <Divider margin="none" className="mb-8" />
         
         {/* Mobile View (md:hidden): Top Green Box for Location + Centered Black Phone Text Below */}
