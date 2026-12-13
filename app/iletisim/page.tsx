@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Image from 'next/image';
 import { Playfair_Display } from 'next/font/google';
 import { SITE_CONFIG } from '@/data/site';
@@ -88,26 +89,79 @@ export default function IletisimPage() {
                 </div>
               </div>
 
-              <div className="pt-2 border-t border-[#E5E5E5] flex flex-wrap gap-x-8 gap-y-3 text-sm text-[#555555]">
+              <p className="text-sm text-[#666666]">
+                Google Haritalar&apos;daki adımız: <span className="font-semibold text-black">Bakırköy Çekici Neon Oto Kurtarıcı</span>
+              </p>
+
+              <dl className="pt-4 border-t border-[#E5E5E5] grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4 text-sm text-[#555555]">
                 <div>
-                  <span className="font-semibold text-black block text-xs uppercase tracking-wider">Hizmet Bölgesi</span>
-                  <span>Bakırköy &amp; Tüm İstanbul</span>
+                  <dt className="font-semibold text-black text-xs uppercase tracking-wider">Telefon</dt>
+                  <dd>
+                    <TrackedPhoneLink location="iletisim_info" className="font-bold text-black hover:text-[#00BF63] transition-colors">
+                      {SITE_CONFIG.phone}
+                    </TrackedPhoneLink>
+                  </dd>
                 </div>
                 <div>
-                  <span className="font-semibold text-black block text-xs uppercase tracking-wider">İkinci Hat</span>
-                  <TrackedPhoneLink
-                    href={SITE_CONFIG.phone2TelLink}
-                    location="iletisim_info_2"
-                    className="hover:text-[#00BF63] transition-colors"
-                  >
-                    {SITE_CONFIG.phone2}
-                  </TrackedPhoneLink>
+                  <dt className="font-semibold text-black text-xs uppercase tracking-wider">İkinci Hat</dt>
+                  <dd>
+                    <TrackedPhoneLink
+                      href={SITE_CONFIG.phone2TelLink}
+                      location="iletisim_info_2"
+                      className="hover:text-[#00BF63] transition-colors"
+                    >
+                      {SITE_CONFIG.phone2}
+                    </TrackedPhoneLink>
+                  </dd>
                 </div>
                 <div>
-                  <span className="font-semibold text-black block text-xs uppercase tracking-wider">Çalışma Saatleri</span>
-                  <span className="text-[#00BF63] font-bold">7/24 Hizmet</span>
+                  <dt className="font-semibold text-black text-xs uppercase tracking-wider">WhatsApp</dt>
+                  <dd>
+                    <a
+                      href={SITE_CONFIG.whatsappLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-[#00BF63] transition-colors"
+                    >
+                      {SITE_CONFIG.phone}
+                    </a>
+                  </dd>
                 </div>
-              </div>
+                <div>
+                  <dt className="font-semibold text-black text-xs uppercase tracking-wider">E-posta</dt>
+                  <dd>
+                    <a href={SITE_CONFIG.emailLink} className="hover:text-[#00BF63] transition-colors break-all">
+                      {SITE_CONFIG.email}
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-black text-xs uppercase tracking-wider">Çalışma Saatleri</dt>
+                  <dd className="text-[#00BF63] font-bold">7/24, hafta sonu ve tatiller dahil</dd>
+                </div>
+                <div>
+                  <dt className="font-semibold text-black text-xs uppercase tracking-wider">Hizmet Bölgesi</dt>
+                  <dd>
+                    <Link href="/hizmet-bolgeleri" className="hover:text-[#00BF63] transition-colors">
+                      İstanbul&apos;un tüm ilçeleri, Kocaeli ve Tekirdağ &rarr;
+                    </Link>
+                  </dd>
+                </div>
+                <div className="sm:col-span-2">
+                  <dt className="font-semibold text-black text-xs uppercase tracking-wider">Sosyal Medya</dt>
+                  <dd className="flex flex-wrap gap-x-5 gap-y-1">
+                    <a href={SITE_CONFIG.socialLinks.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-[#00BF63] transition-colors">
+                      Instagram: @neonotokurtarma
+                    </a>
+                    <a href={SITE_CONFIG.socialLinks.tiktok} target="_blank" rel="noopener noreferrer" className="hover:text-[#00BF63] transition-colors">
+                      TikTok: @neonotokurtarma
+                    </a>
+                    <a href={SITE_CONFIG.socialLinks.youtube} target="_blank" rel="noopener noreferrer" className="hover:text-[#00BF63] transition-colors">
+                      YouTube: @neonotokurtarma
+                    </a>
+                  </dd>
+                </div>
+              </dl>
             </div>
 
             {/* Column 2: Editorial Image */}
@@ -136,7 +190,7 @@ export default function IletisimPage() {
               Bizi bulun.
             </h2>
             <p className="text-base md:text-lg text-[#555555] leading-relaxed">
-              Bakırköy merkezli olarak İstanbul ve çevre ilçelerde oto kurtarma ve yol yardım hizmeti sunuyoruz.
+              Merkezimiz Bakırköy&apos;de. İstanbul&apos;un tüm ilçelerine, ayrıca Kocaeli ve Tekirdağ&apos;a 7/24 oto çekici, oto kurtarma ve yol yardım hizmeti veriyoruz.
             </p>
             <p className="text-sm md:text-base font-semibold text-black pt-1">
               {SITE_CONFIG.location.formattedAddress}

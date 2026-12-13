@@ -15,7 +15,7 @@ const playfair = Playfair_Display({
 export const metadata = constructMetadata({
   title: 'Sosyal Medya & Dijital Topluluk | NEON Oto Kurtarma',
   description:
-    'NEON Oto Kurtarma Instagram, TikTok ve YouTube hesaplarımız. 38.000+ takipçili dijital topluluğumuz ve canlı saha operasyon videolarımız.',
+    'NEON Oto Kurtarma Instagram, TikTok ve YouTube hesaplarımız. 45.000+ takipçili dijital topluluğumuz ve canlı saha operasyon videolarımız.',
   path: '/sosyal-medya',
 });
 
@@ -30,7 +30,7 @@ export default function SosyalMedyaPage() {
               Sahada ve dijitalde{' '}
               <br />
               <span className={`${playfair.className} italic font-normal tracking-normal text-[#00BF63]`}>
-                38.000+ takipçi.
+                45.000+ takipçi.
               </span>
             </h1>
 
@@ -79,7 +79,7 @@ export default function SosyalMedyaPage() {
                 </div>
 
                 <span className="text-xs font-bold uppercase tracking-widest text-black border border-black/30 px-3 py-1 bg-gray-50">
-                  15.000+ TAKİPÇİ
+                  17.000+ TAKİPÇİ
                 </span>
               </div>
 
@@ -140,7 +140,7 @@ export default function SosyalMedyaPage() {
                 </div>
 
                 <span className="text-xs font-bold uppercase tracking-widest text-black border border-black/30 px-3 py-1 bg-gray-50">
-                  8.000+ TAKİPÇİ
+                  8.700+ TAKİPÇİ
                 </span>
               </div>
 
@@ -201,7 +201,7 @@ export default function SosyalMedyaPage() {
                 </div>
 
                 <span className="text-xs font-bold uppercase tracking-widest text-black border border-black/30 px-3 py-1 bg-gray-50">
-                  15.000+ ABONE
+                  20.000+ ABONE
                 </span>
               </div>
 
@@ -253,7 +253,7 @@ export default function SosyalMedyaPage() {
             </span>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight uppercase leading-tight">
-              38.000+ SÜRÜCÜYLE{' '}
+              45.000+ SÜRÜCÜYLE{' '}
               <span className={`${playfair.className} italic font-normal text-[#00BF63] lowercase`}>
                 büyüyen topluluk.
               </span>

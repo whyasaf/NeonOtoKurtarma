@@ -14,7 +14,7 @@ const playfair = Playfair_Display({
 const SOCIAL_CHANNELS = [
   {
     name: 'INSTAGRAM',
-    count: '15.000+ TAKİPÇİ',
+    count: '17.000+ TAKİPÇİ',
     url: SITE_CONFIG.socialLinks.instagram,
     icon: (
       <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -24,7 +24,7 @@ const SOCIAL_CHANNELS = [
   },
   {
     name: 'TIKTOK',
-    count: '8.000+ TAKİPÇİ',
+    count: '8.700+ TAKİPÇİ',
     url: SITE_CONFIG.socialLinks.tiktok,
     icon: (
       <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -34,7 +34,7 @@ const SOCIAL_CHANNELS = [
   },
   {
     name: 'YOUTUBE',
-    count: '15.000+ ABONE',
+    count: '20.000+ ABONE',
     url: SITE_CONFIG.socialLinks.youtube,
     icon: (
       <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -54,7 +54,7 @@ export function SocialMediaSection() {
             <h3 className="text-xl md:text-2xl font-extrabold text-black tracking-tight">
               Sahada ve dijitalde{' '}
               <span className={`${playfair.className} italic font-normal text-[#00BF63]`}>
-                38.000+ takipçi.
+                45.000+ takipçi.
               </span>
             </h3>
             <p className="text-xs md:text-sm text-[#666666]">
