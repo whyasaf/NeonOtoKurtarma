@@ -21,7 +21,7 @@ const GROUPS: { key: string; title: string; match: (region: RegionItem) => boole
 ];
 
 export const metadata = constructMetadata({
-  title: 'Hizmet Bölgeleri | İstanbul Çekici & Oto Kurtarma | NEON',
+  title: 'İstanbul Çekici | Tüm İlçelerde 7/24 Oto Çekici – NEON',
   description:
     'NEON Oto Kurtarma hizmet bölgeleri: Bakırköy merkezli, İstanbul\'un tüm ilçeleri ile Kocaeli ve Tekirdağ\'da 7/24 oto çekici ve yol yardım.',
   path: '/hizmet-bolgeleri',
@@ -34,9 +34,9 @@ export default function HizmetBolgeleriPage() {
         <Container size="wide">
           <div className="max-w-4xl space-y-6">
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-black leading-[1.1]">
-              Hizmet{' '}
+              İstanbul çekici{' '}
               <span className={`${playfair.className} italic font-normal tracking-normal text-[#00BF63]`}>
-                bölgelerimiz.
+                hizmet bölgeleri.
               </span>
             </h1>
             <p className="text-lg md:text-xl text-[#555555] leading-relaxed max-w-2xl font-normal pt-2">

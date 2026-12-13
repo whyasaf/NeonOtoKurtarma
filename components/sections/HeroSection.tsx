@@ -26,7 +26,7 @@ export function HeroSection() {
           </Heading>
 
           <Text variant="lead" className="max-w-2xl text-gray-700 text-base md:text-xl">
-            Yolda kaldığınızda hareket devam eder. {SITE_CONFIG.brandName}, Bakırköy merkezli 7/24 nöbetçi oto çekici ve yol yardım hizmetidir: arıza ve kaza çekici, akü takviyesi ve lastik değişimi. Çekici numaramız {SITE_CONFIG.phone}. Arayın ya da konumunuzu gönderin, size en yakın ekibimizi yönlendirelim.
+            Yolda kaldığınızda hareket devam eder. {SITE_CONFIG.brandName}, Bakırköy merkezli 7/24 nöbetçi oto çekici, oto kurtarıcı ve yol yardım hizmetidir: arıza ve kaza sonrası araç çekici, araç kurtarma, akü takviyesi ve lastik değişimi. Çekici numaramız {SITE_CONFIG.phone}. Arayın ya da konumunuzu gönderin, size en yakın ekibimizi yönlendirelim.
           </Text>
 
           {/* Restrained CTA Hierarchy: Mobile vs Desktop Layout */}

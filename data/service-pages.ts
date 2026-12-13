@@ -34,13 +34,13 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: 'ariza-kaza',
     name: 'Oto çekici',
-    h1: 'Oto çekici: arıza ve kaza sonrası araç taşıma.',
-    metaTitle: 'Oto Çekici | Arıza & Kaza Araç Taşıma 7/24 – NEON',
+    h1: 'Oto çekici ve araç çekici: arıza ve kaza sonrası araç kurtarma.',
+    metaTitle: 'Oto Çekici & Araç Çekici 7/24 | Araç Kurtarma – NEON',
     metaDescription:
-      'Arıza yapan ya da kaza geçiren aracınız için 7/24 oto çekici ve acil araç çekme hizmeti. Bakırköy merkezli, tüm İstanbul. Çekici numarası: 0545 154 19 10.',
+      'Arızalı ya da kazalı aracınız için 7/24 oto çekici, araç çekici ve araç kurtarma. Bakırköy merkezli, tüm İstanbul. Çekici numarası: 0545 154 19 10.',
     summary: 'Arıza ve kaza sonrası aracı güvenle servise, otoparka ya da istediğiniz adrese taşıma.',
     intro:
-      'Aracınız yolda durduysa, kaza geçirdiyse ya da çalışmıyorsa 7/24 oto çekici hizmeti veriyoruz. Aracı bulunduğu noktadan alıp servise, otoparka ya da belirttiğiniz adrese güvenle taşıyoruz.',
+      'Aracınız yolda durduysa, kaza geçirdiyse ya da çalışmıyorsa 7/24 oto çekici ve araç kurtarma hizmeti veriyoruz. Araç çekici ile aracı bulunduğu noktadan alıp servise, otoparka ya da belirttiğiniz adrese güvenle taşıyoruz.',
     sections: [
       {
         title: 'Hangi durumlarda çekici çağırılır?',
@@ -162,13 +162,13 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: 'vip-transfer',
     name: 'VIP araç transferi',
-    h1: 'Lüks araç transferi ve şehirler arası araç taşıma.',
-    metaTitle: 'Lüks Araç Transferi & Şehirler Arası Araç Taşıma – NEON',
+    h1: 'Lüks ve premium araç transferi.',
+    metaTitle: 'Lüks & Premium Araç Transferi | VIP Araç Taşıma – NEON',
     metaDescription:
-      'Değerli ve lüks araçlar için özenli VIP araç transferi, şehir içi ve şehirler arası araç taşıma. Bakırköy merkezli. Bilgi: 0545 154 19 10.',
+      'Lüks, premium ve değerli araçlar için özenli VIP araç transferi; şehir içi ve şehirler arası araç taşıma. Bakırköy merkezli. Bilgi: 0545 154 19 10.',
     summary: 'Değerli ve lüks araçların şehir içi ve şehirler arası özel taşıma hizmeti.',
     intro:
-      'Değerli ve lüks araçları şehir içinde ve şehirler arasında özenle taşıyoruz. Aracın değerine ve taşıma koşullarına uygun ekipman ve titiz bir operasyonla güvenli nakil sağlıyoruz.',
+      'Lüks, premium ve değerli araçları şehir içinde ve şehirler arasında özenle taşıyoruz. Premium araç transferinde aracın değerine ve taşıma koşullarına uygun ekipman ve titiz bir operasyonla güvenli nakil sağlıyoruz.',
     sections: [
       {
         title: 'Hangi durumlarda VIP transfer tercih edilir?',
@@ -179,7 +179,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       {
         title: 'Taşıma öncesi bize ne söylemelisiniz?',
         paragraphs: [
-          'Aracın marka ve modeli, alınacak ve teslim edilecek adres, tarih ve aracın taşınmasına dair özel istekleriniz yeterli. Fiyat; mesafe, aracın durumu ve taşıma koşullarına göre netleştirilir, bunun için bizi arayabilirsiniz.',
+          'Aracın marka ve modeli, alınacak ve teslim edilecek adres, tarih ve aracın taşınmasına dair özel istekleriniz yeterli. Fiyat; mesafe, aracın durumu ve taşıma koşullarına göre netleştirilir, bunun için bizi arayabilirsiniz. Aracınızın dış etkenlerden tamamen korunmasını istiyorsanız kapalı kasa araç taşıma seçeneğimiz de var.',
         ],
       },
     ],
@@ -268,6 +268,222 @@ export const SERVICE_PAGES: ServicePage[] = [
         question: 'Kayar kasa, ahtapot veya aparatlı çekiciyi nasıl çağırırım?',
         answer:
           'Bizi arayın ya da WhatsApp\'tan konumunuzu gönderin. Aracın durumunu anlatın, size uygun ekipmanla yola çıkalım.',
+      },
+    ],
+  },
+  {
+    slug: "ahtapot-cekici",
+    name: "Ahtapot çekici",
+    h1: "Ahtapot çekici: dar ve zor yerlerden araç kurtarma.",
+    metaTitle: "Ahtapot Çekici 7/24 | Dar Alan ve Şarampol Kurtarma – NEON",
+    metaDescription:
+      "Dar sokak, şarampol ya da normal çekicinin yaklaşamadığı yerlerde kalan araçlar için 7/24 ahtapot çekici hizmeti. İstanbul geneli. Telefon: 0545 154 19 10.",
+    summary: "Dar, erişimi zor ya da yoldan çıkmış araçlar için ahtapot çekici.",
+    intro:
+      "Aracınız dar bir sokakta sıkıştıysa, yoldan çıkıp şarampole düştüyse ya da normal bir çekicinin yaklaşamadığı bir yerde kaldıysa 7/24 ahtapot çekici hizmeti veriyoruz. Konumunuzu ve aracın durumunu anlatın, uygun ekipmanla yola çıkalım.",
+    sections: [
+      {
+        title: "Ahtapot çekici nedir?",
+        paragraphs: [
+          "Ahtapot çekici, kollu bir kaldırma donanımıyla aracı bulunduğu yerden kaldırıp çıkarmaya yarayan çekici türüdür. Aracın önüne yanaşmanın mümkün olmadığı dar ve zor alanlarda kullanılır.",
+        ],
+      },
+      {
+        title: "Hangi durumlarda gerekir?",
+        paragraphs: [
+          "Yoldan çıkıp şarampole, hendeğe ya da yamaca düşen araçlarda; dar ve araç sıkışık sokaklarda; normal çekicinin manevra yapamadığı yerlerde ahtapot çekici gerekir. Emin değilseniz durumu anlatın, birlikte karar verelim.",
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: "Ahtapot çekici ile normal çekici arasındaki fark nedir?",
+        answer:
+          "Normal çekicide araç rampadan ya da kayar kasaya yüklenir. Ahtapot çekici ise aracı kollu donanımla kaldırdığı için yanaşmanın zor olduğu yerlerde de iş görür.",
+      },
+      {
+        question: "Şarampole düşen aracı çıkarabilir misiniz?",
+        answer:
+          "Evet, bu tür durumlar için ahtapot çekici hizmeti veriyoruz. Aracın konumunu ve durumunu telefonda anlatırsanız uygun ekipmanı belirleriz.",
+      },
+      {
+        question: "Ahtapot çekici 7/24 mü?",
+        answer:
+          "Evet. Gece ve hafta sonu dahil 7/24 arayabilirsiniz.",
+      },
+    ],
+  },
+  {
+    slug: "aparatli-cekici",
+    name: "Aparatlı çekici",
+    h1: "Aparatlı çekici ile araç çekme.",
+    metaTitle: "Aparatlı Çekici 7/24 | İstanbul Araç Çekme – NEON",
+    metaDescription:
+      "Aracın ön ya da arka aksını kaldırarak taşıyan aparatlı çekici ile 7/24 araç çekme. İstanbul geneli hizmet. Telefon: 0545 154 19 10.",
+    summary: "Aracın bir aksını kaldırarak taşıyan aparatlı çekici hizmeti.",
+    intro:
+      "Aparatlı çekici, aracın ön ya da arka aksını özel bir aparatla kaldırarak taşır. Kısa mesafeli araç çekmede ve dar alanlarda pratik bir çözümdür. İstanbul genelinde 7/24 aparatlı çekici hizmeti veriyoruz.",
+    sections: [
+      {
+        title: "Aparatlı çekici hangi araçlar için uygun?",
+        paragraphs: [
+          "Aracın bu şekilde taşınmasına uygun olup olmadığı marka, şanzıman tipi ve arızanın yerine göre değişir. Bazı araçlarda, örneğin dört çeker ya da otomatik şanzımanlı bazı modellerde, kayar kasa çekici daha güvenli olabilir. Aracınızın marka ve modelini söylerseniz telefonda birlikte netleştiririz.",
+        ],
+      },
+      {
+        title: "Ne zaman tercih edilir?",
+        paragraphs: [
+          "Kısa mesafede aracı servise ya da otoparka götürmek, dar bir sokaktan çıkarmak ya da hızlıca yol kenarından almak gerektiğinde aparatlı çekici pratik bir seçenektir.",
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: "Aparatlı çekici aracıma zarar verir mi?",
+        answer:
+          "Uygun araçta doğru şekilde kullanıldığında vermez. Aracınız uygun değilse kayar kasa çekici öneririz; bunu telefonda birlikte belirleriz.",
+      },
+      {
+        question: "Aparatlı çekici ile kayar kasa arasındaki fark nedir?",
+        answer:
+          "Aparatlı çekicide aracın bir aksı kaldırılır, diğer tekerlekler yolda kalır. Kayar kasada araç tamamen platforma yüklenir.",
+      },
+      {
+        question: "Aparatlı çekici 7/24 mü?",
+        answer:
+          "Evet. Gece ve hafta sonu dahil 7/24 arayabilirsiniz.",
+      },
+    ],
+  },
+  {
+    slug: "sehirler-arasi-arac-tasima",
+    name: "Şehirler arası araç taşıma",
+    h1: "İstanbul şehirler arası araç taşıma.",
+    metaTitle: "İstanbul Şehirler Arası Araç Taşıma | Oto Transfer – NEON",
+    metaDescription:
+      "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a çekici ile şehirler arası araç taşıma. Planlı ve acil taşıma için arayın: 0545 154 19 10.",
+    summary: "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a araç taşıma.",
+    intro:
+      "Aracınızı İstanbul'dan başka bir şehre ya da başka bir şehirden İstanbul'a taşımamız gerekiyorsa şehirler arası araç taşıma hizmeti veriyoruz. Arızalı, kazalı ya da sürülmesini istemediğiniz araçları çekici ile güvenle teslim ediyoruz.",
+    sections: [
+      {
+        title: "Hangi durumlarda şehirler arası taşıma?",
+        paragraphs: [
+          "Başka bir şehirden aldığınız aracı getirmek, şehir dışında arızalanan aracı İstanbul'daki servisinize taşımak, taşınma sırasında aracınızı göndermek ya da aracı sürmeden teslim etmek istediğinizde şehirler arası araç taşıma uygundur.",
+        ],
+      },
+      {
+        title: "Fiyat ve planlama",
+        paragraphs: [
+          "Fiyat; mesafe, aracın durumu ve taşıma tarihine göre netleşir. Alış ve teslim adresini, aracın marka ve modelini ve istediğiniz tarihi iletmeniz yeterli. Değerli ve lüks araçlar için VIP araç transferi sayfamıza da göz atabilirsiniz.",
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: "Hangi şehirlere araç taşıyorsunuz?",
+        answer:
+          "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a taşıma yapıyoruz. Gideceğiniz şehri söyleyin, planlamayı ve fiyatı birlikte netleştirelim.",
+      },
+      {
+        question: "Arızalı ya da kazalı araç taşınabilir mi?",
+        answer:
+          "Evet. Aracın durumunu belirtirseniz uygun çekiciyle taşırız.",
+      },
+      {
+        question: "Önceden randevu gerekir mi?",
+        answer:
+          "Planlı taşımalarda önceden haber vermeniz en iyisidir. Acil durumlar için de bizi arayabilirsiniz.",
+      },
+    ],
+  },
+  {
+    slug: "kapali-otopark-cekici",
+    name: "Kapalı otopark çekici",
+    h1: "Kapalı otopark çekici: otoparkta kalan araca müdahale.",
+    metaTitle: "Kapalı Otopark Çekici 7/24 | Otoparktan Araç Kurtarma – NEON",
+    metaDescription:
+      "AVM, site ve iş merkezi kapalı otoparklarında kalan araçlar için 7/24 kapalı otopark çekici ve araç kurtarma. İstanbul geneli. Telefon: 0545 154 19 10.",
+    summary: "Kapalı otoparkta çalışmayan ya da kalan araçlar için otoparktan araç kurtarma.",
+    intro:
+      "Aracınız AVM, site ya da iş merkezinin kapalı otoparkında çalışmıyorsa, arızalandıysa ya da kaza yaptıysa 7/24 kapalı otopark çekici hizmeti veriyoruz. Alçak tavan, dar rampa ve kısıtlı manevra alanına uygun ekipmanla aracınızı otoparktan çıkarıp istediğiniz adrese taşıyoruz.",
+    sections: [
+      {
+        title: "Kapalı otoparkta neden özel çekici gerekir?",
+        paragraphs: [
+          "Kapalı otoparklarda tavan yüksekliği ve rampa eğimi çoğu zaman normal bir çekicinin girmesine izin vermez. Bu yüzden otoparkın yapısına uygun ekipmanla çalışmak gerekir.",
+          "Aracı önce otoparktan güvenle çıkarır, gerekirse dışarıda uygun çekiciye aktararak servise ya da belirttiğiniz adrese taşırız.",
+        ],
+      },
+      {
+        title: "Arama yaparken bize ne söylemelisiniz?",
+        paragraphs: [
+          "Otoparkın adı ve kaçıncı katta olduğunuz, aracın marka ve modeli ve ne olduğu yeterli. Biliyorsanız otopark girişindeki yükseklik sınırını da belirtin. Akü bittiyse çoğu zaman yerinde akü takviyesiyle de çözülebilir.",
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: "AVM otoparkında kalan aracı çıkarabilir misiniz?",
+        answer:
+          "Evet. AVM, site ve iş merkezi kapalı otoparklarında kalan araçlar için hizmet veriyoruz. Otoparkın adını ve katını söylemeniz yeterli.",
+      },
+      {
+        question: "Aracım sadece çalışmıyorsa çekici gerekir mi?",
+        answer:
+          "Her zaman gerekmez. Akü bittiyse önce yerinde akü takviyesi deneriz; araç çalışmazsa otoparktan çıkarıp taşırız.",
+      },
+      {
+        question: "Kapalı otopark çekici 7/24 mü?",
+        answer:
+          "Evet. Gece ve hafta sonu dahil 7/24 arayabilirsiniz. Otoparkın açık olduğu saatlerde müdahale edebiliyoruz.",
+      },
+    ],
+  },
+  {
+    slug: "kapali-kasa-arac-tasima",
+    name: "Kapalı kasa araç taşıma",
+    h1: "Kapalı kasa araç taşıma: lüks araçlar için korumalı transfer.",
+    metaTitle: "Kapalı Kasa Araç Taşıma | Lüks Araç Transferi – NEON",
+    metaDescription:
+      "Lüks, klasik ve sıfır araçlar için kapalı kasa araç taşıma. Aracınız yağmur, toz ve taş sıçramasından korunarak şehir içi ve şehirler arası taşınır.",
+    summary: "Lüks, klasik ve sıfır araçlar için dış etkenlerden korunan kapalı kasa taşıma.",
+    intro:
+      "Kapalı kasa araç taşımada aracınız üstü ve yanları kapalı bir taşıyıcıda, yağmur, toz, çamur ve yoldan sıçrayan taşlardan korunarak taşınır. Lüks, klasik, koleksiyon ve sıfır araçlar için şehir içinde ve şehirler arasında kapalı kasa transfer hizmeti veriyoruz.",
+    sections: [
+      {
+        title: "Kapalı kasa hangi araçlar için tercih edilir?",
+        paragraphs: [
+          "Değeri yüksek lüks ve spor araçlar, klasik ve koleksiyon araçlar, galeriden ya da bayiden alınan sıfır araçlar ve boyası, kaplaması hassas araçlar için kapalı kasa en güvenli seçenektir. Araç taşıma boyunca gözlerden de uzak kalır.",
+        ],
+      },
+      {
+        title: "Açık çekici ile farkı ne?",
+        paragraphs: [
+          "Açık çekicide araç yol boyunca hava ve yol koşullarına açıktır. Kapalı kasada ise aracın üstü ve yanları kapalıdır; uzun yolda ve kötü havada aracın kirlenme ya da hasar görme riski en aza iner. Şehirler arası taşımalarda bu fark daha belirgindir.",
+        ],
+      },
+    ],
+    steps: DEFAULT_STEPS,
+    faqs: [
+      {
+        question: "Kapalı kasa ile şehirler arası taşıma yapıyor musunuz?",
+        answer:
+          "Evet. İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a kapalı kasa araç taşıma yapıyoruz. Tarih ve adresleri iletirseniz planlamayı birlikte yaparız.",
+      },
+      {
+        question: "Kapalı kasa taşımanın fiyatı nasıl belirlenir?",
+        answer:
+          "Mesafe, aracın türü ve taşıma tarihine göre belirlenir. Bilgi için bizi arayabilirsiniz.",
+      },
+      {
+        question: "Önceden randevu gerekir mi?",
+        answer:
+          "Kapalı kasa taşımada önceden haber vermeniz en iyisidir. Acil durumlar için de arayabilirsiniz.",
       },
     ],
   },

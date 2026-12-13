@@ -59,4 +59,54 @@ export const SERVICES_DATA: ServiceItem[] = [
     description:
       'Sürülemeyen, hasarlı ya da dar ve erişimi zor bir yerde kalan araçlar için kayar kasa, ahtapot ve aparatlı çekici hizmeti veriyoruz. Aracınızın durumuna göre uygun ekipmanı birlikte belirliyoruz.',
   },
+  {
+    id: "ahtapot-cekici",
+    slug: "ahtapot-cekici",
+    number: "06",
+    title: "AHTAPOT ÇEKİCİ",
+    meta: ["DAR ALAN", '7/24'],
+    shortDescription: "Dar, erişimi zor ya da yoldan çıkmış araçlar için ahtapot çekici.",
+    description:
+      "Dar sokakta sıkışan, şarampole düşen ya da normal çekicinin yaklaşamadığı yerde kalan araçlar için 7/24 ahtapot çekici hizmeti veriyoruz.",
+  },
+  {
+    id: "aparatli-cekici",
+    slug: "aparatli-cekici",
+    number: "07",
+    title: "APARATLI ÇEKİCİ",
+    meta: ["ARAÇ ÇEKME", '7/24'],
+    shortDescription: "Aracın bir aksını kaldırarak taşıyan aparatlı çekici.",
+    description:
+      "Kısa mesafeli araç çekmede ve dar alanlarda aracın ön ya da arka aksını kaldırarak taşıyan aparatlı çekici hizmeti veriyoruz.",
+  },
+  {
+    id: "sehirler-arasi-arac-tasima",
+    slug: "sehirler-arasi-arac-tasima",
+    number: "08",
+    title: "ŞEHİRLER ARASI ARAÇ TAŞIMA",
+    meta: ["İSTANBUL ÇIKIŞLI", '7/24'],
+    shortDescription: "İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a araç taşıma.",
+    description:
+      "Arızalı, kazalı ya da sürülmesini istemediğiniz araçları İstanbul'dan diğer şehirlere ve diğer şehirlerden İstanbul'a çekici ile taşıyoruz.",
+  },
+  {
+    id: "kapali-otopark-cekici",
+    slug: "kapali-otopark-cekici",
+    number: "09",
+    title: "KAPALI OTOPARK ÇEKİCİ",
+    meta: ["OTOPARK", '7/24'],
+    shortDescription: "Kapalı otoparkta çalışmayan ya da kalan araçlar için otoparktan araç kurtarma.",
+    description:
+      "AVM, site ve iş merkezi kapalı otoparklarında kalan araçları alçak tavan ve dar rampaya uygun ekipmanla çıkarıp taşıyoruz.",
+  },
+  {
+    id: "kapali-kasa-arac-tasima",
+    slug: "kapali-kasa-arac-tasima",
+    number: "10",
+    title: "KAPALI KASA ARAÇ TAŞIMA",
+    meta: ["LÜKS ARAÇ", '7/24'],
+    shortDescription: "Lüks, klasik ve sıfır araçlar için dış etkenlerden korunan kapalı kasa taşıma.",
+    description:
+      "Lüks, klasik, koleksiyon ve sıfır araçları üstü kapalı taşıyıcıda, şehir içi ve şehirler arası korumalı olarak taşıyoruz.",
+  },
 ];
