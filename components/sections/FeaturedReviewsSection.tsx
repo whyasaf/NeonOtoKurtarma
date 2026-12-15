@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useCallback } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { ModalPortal } from '@/components/ui/ModalPortal';
 import { REVIEWS, type Review } from '@/data/reviews';
@@ -54,6 +55,22 @@ export function FeaturedReviewsSection() {
                   <p className="text-xs md:text-sm text-[#333333] leading-relaxed font-normal italic">
                     &ldquo;{review.comment}&rdquo;
                   </p>
+                  {review.photos && review.photos.length > 0 && (
+                    <div className="flex items-center gap-3">
+                      <div className="relative w-14 h-14 shrink-0 overflow-hidden bg-gray-100">
+                        <Image
+                          src={review.photos[0]}
+                          alt={`${review.name} yorumundaki fotoğraf`}
+                          fill
+                          sizes="56px"
+                          className="object-cover"
+                        />
+                      </div>
+                      <span className="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">
+                        {review.photos.length} fotoğraf
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 <div className="pt-4 border-t border-gray-100 flex items-center justify-between">
@@ -122,6 +139,15 @@ export function FeaturedReviewsSection() {
                 &ldquo;{selectedReview.fullComment}&rdquo;
               </p>
             </div>
+            {selectedReview.photos && selectedReview.photos.length > 0 && (
+              <div className="flex gap-3 overflow-x-auto">
+                {selectedReview.photos.map((photo) => (
+                  <div key={photo} className="relative w-40 shrink-0 aspect-[9/16] overflow-hidden bg-gray-100">
+                    <Image src={photo} alt={`${selectedReview.name} yorumundaki fotoğraf`} fill sizes="160px" className="object-cover" />
+                  </div>
+                ))}
+              </div>
+            )}
 
             {/* Bottom Action */}
             <div className="pt-4 border-t border-gray-100 flex items-center justify-between">

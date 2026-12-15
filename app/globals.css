@@ -175,3 +175,82 @@ body {
 .group:hover .neon-border-spinner {
   opacity: 1;
 }
+
+/* Marki Labs signature: shared footer line for Marki Labs sites.
+   The logo is a CSS mask so it takes the link colour on any background. */
+.mkl-sign {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.625rem;
+  text-align: right;
+}
+
+.mkl-link {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.375rem;
+  color: var(--color-white);
+  transition: color 0.2s ease;
+}
+
+.mkl-mark {
+  position: relative;
+  display: inline-block;
+}
+
+.mkl {
+  display: block;
+  width: 121px;
+  height: 19px;
+  background: currentColor;
+  -webkit-mask: url(/logos/markilabs.png) center / contain no-repeat;
+  mask: url(/logos/markilabs.png) center / contain no-repeat;
+}
+
+.mkl-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+/* The footer is the accent green, so the hover colour is black, as on the other footer links. */
+footer .mkl-link:hover,
+footer .mkl-link:focus-visible {
+  color: var(--color-black);
+  text-decoration: none !important;
+}
+
+footer .mkl-link:hover::after,
+footer .mkl-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+footer .mkl-link:focus-visible {
+  outline-color: var(--color-white);
+}
+
+@media (max-width: 559.98px) {
+  .mkl-sign {
+    width: 100%;
+    align-items: flex-start;
+    text-align: left;
+    padding-top: 1rem;
+    border-top: 1px dashed currentColor;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkl-link,
+  .mkl-link::after {
+    transition: none;
+  }
+}

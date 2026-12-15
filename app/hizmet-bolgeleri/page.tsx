@@ -77,18 +77,17 @@ export default function HizmetBolgeleriPage() {
                       </Link>
                     </h3>
                     {semts.length > 0 ? (
-                      <ul className="flex flex-wrap gap-1.5 pt-3">
-                        {semts.map((semt) => (
-                          <li key={semt.slug}>
-                            <Link
-                              href={`/${semt.slug}`}
-                              className="inline-block border border-[#E5E5E5] px-2 py-0.5 text-[13px] text-[#444444] hover:border-black hover:text-black transition-colors"
-                            >
+                      // Same look as the plain area list on other cards, but every semt is a link.
+                      <p className="text-sm text-[#666666] pt-2">
+                        {semts.map((semt, index) => (
+                          <span key={semt.slug}>
+                            {index > 0 && ', '}
+                            <Link href={`/${semt.slug}`} className="hover:text-black transition-colors">
                               {semt.name}
                             </Link>
-                          </li>
+                          </span>
                         ))}
-                      </ul>
+                      </p>
                     ) : (
                       <p className="text-sm text-[#666666] pt-2">
                         {region.areas.slice(0, 4).join(', ')}

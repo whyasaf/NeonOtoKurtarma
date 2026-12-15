@@ -9,6 +9,8 @@ export interface Review {
   comment: string;
   /** Full review text, copied from the Google Maps listing (emojis removed). */
   fullComment: string;
+  /** Photos the reviewer attached on Google Maps, served from /public (metadata stripped). */
+  photos?: string[];
 }
 
 // Rating summary shown on the Google Maps listing "Bakırköy Çekici Neon Oto
@@ -22,6 +24,52 @@ export const GOOGLE_REVIEWS = {
 // Only real Google Maps reviews belong here. Never add reviews that did not
 // come from a customer on the listing.
 export const REVIEWS: Review[] = [
+  {
+    id: 100,
+    name: "Mustafa K.",
+    rating: 5,
+    date: "Aralık 2026",
+    comment: "İstanbul Bakırköy bölgesinde çekici hizmeti aldım, çok hızlı geldiler.",
+    fullComment:
+      "İstanbul Bakırköy bölgesinde çekici hizmeti aldım çok hızlı geldiler ve gayet ilgili davrandılar işlerini düzgün yapan güvenilir bir oto kurtarıcı kesinlikle tavsiye ederim..",
+  },
+  {
+    id: 101,
+    name: "Yağmur C.",
+    rating: 5,
+    date: "Aralık 2026",
+    comment: "Aracımızı Furkan Bey'e emanet ettik, aracımızla çok güzel ilgilendi.",
+    fullComment:
+      "0 araç teslimatı ve ppf işlemleri için aracımızı Furkan Beye emanet ettik aracımızla çok güzel ilgilendi. Bakırköy civarında çekici ihtiyacı olanlara tavsiye ederim, biz çok memnun kaldık.",
+    photos: ["/images/yorumlar/yagmur-c-1.jpg"],
+  },
+  {
+    id: 102,
+    name: "Görkem T.",
+    rating: 5,
+    date: "Aralık 2026",
+    comment: "Bakırköy E-5'te aracım arıza yaptı, en kısa sürede konumumuza geldi.",
+    fullComment:
+      "Bakırköy E-5 Aracım arıza yaptı Furkan Bey’e ulaştık teşekkür ederiz en kısa sürede bulunduğumuz konuma gelerek bize yardımcı oldu.",
+  },
+  {
+    id: 103,
+    name: "Semih D.",
+    rating: 5,
+    date: "Aralık 2026",
+    comment: "Kötü bir noktada kaldım, kısa bir sürede geldi, memnun kaldım.",
+    fullComment:
+      "Bakırköy de çekici lazım oldu kötü bir noktada kaldım kısa bir sürede geldi teşekkür ederim memnun kaldım",
+  },
+  {
+    id: 104,
+    name: "Ryuju K.",
+    rating: 5,
+    date: "Aralık 2026",
+    comment: "Aracımı Sakarya'ya sorunsuz ve güvenli şekilde götürdü.",
+    fullComment:
+      "İstanbul Avrupa yakasında yolda kaldım birkaç çekiciyle görüştüm ama aralarında en çok güven veren Furkan bey oldu aracımı Sakarya’ya sorunsuz ve güvenli şekilde götürdü çok teşekkür ederim",
+  },
   {
     id: 2,
     name: "Fırat Ö.",

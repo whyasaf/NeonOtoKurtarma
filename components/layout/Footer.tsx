@@ -212,21 +212,30 @@ export function Footer() {
             </ul>
           </nav>
 
-          {/* Right: Developer Credit */}
-          <div className="space-y-1 order-3 md:text-right md:justify-self-end">
+          {/* Right: Marki Labs signature (same line on every Marki Labs site) */}
+          <div className="mkl-sign order-3 md:justify-self-end">
+            <a
+              href="https://markilabs.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="Marki Labs ürünü"
+              className="mkl-link"
+            >
+              <span className="mkl-mark">
+                <span className="mkl" role="img" aria-label="Marki Labs" />
+              </span>
+              <span aria-hidden="true">ürünü</span>
+            </a>
             <p className="text-white">
               Tasarım ve geliştirme:{' '}
               <a
                 href="https://whyasaf.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:opacity-90 transition-opacity text-white font-extrabold"
+                className="hover:text-black transition-colors text-white"
               >
                 whyasaf | Ömer Asaf Ak
               </a>
-            </p>
-            <p className="text-white/90">
-              MARKI LABS — Dijital Tasarım ve Geliştirme
             </p>
           </div>
         </div>
